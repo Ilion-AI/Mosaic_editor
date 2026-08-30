@@ -25,3 +25,6 @@ dist/
 patterns/*/*.json
 patterns/*/*_preview.png
 patterns/library.json
+
+# Local run venv created by run.bat
+.venv-run/
