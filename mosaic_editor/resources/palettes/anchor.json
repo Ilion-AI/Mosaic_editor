@@ -1,0 +1,2942 @@
+[
+ {
+  "code": "Anchor-1",
+  "name": "Snow White",
+  "r": 255,
+  "g": 255,
+  "b": 255
+ },
+ {
+  "code": "Anchor-2",
+  "name": "White",
+  "r": 255,
+  "g": 255,
+  "b": 255
+ },
+ {
+  "code": "Anchor-6",
+  "name": "Salmon Very Light",
+  "r": 255,
+  "g": 196,
+  "b": 184
+ },
+ {
+  "code": "Anchor-8",
+  "name": "Salmon Light",
+  "r": 255,
+  "g": 198,
+  "b": 140
+ },
+ {
+  "code": "Anchor-9",
+  "name": "Salmon Medium Light",
+  "r": 255,
+  "g": 157,
+  "b": 144
+ },
+ {
+  "code": "Anchor-10",
+  "name": "Salmon Medium",
+  "r": 255,
+  "g": 128,
+  "b": 135
+ },
+ {
+  "code": "Anchor-11",
+  "name": "Salmon Medium Dark",
+  "r": 237,
+  "g": 69,
+  "b": 90
+ },
+ {
+  "code": "Anchor-13",
+  "name": "Salmon Dark",
+  "r": 219,
+  "g": 24,
+  "b": 85
+ },
+ {
+  "code": "Anchor-22",
+  "name": "Burgundy Very Dark",
+  "r": 153,
+  "g": 92,
+  "b": 48
+ },
+ {
+  "code": "Anchor-23",
+  "name": "Carnation Ultra Light",
+  "r": 255,
+  "g": 234,
+  "b": 235
+ },
+ {
+  "code": "Anchor-24",
+  "name": "Carnation Very Light",
+  "r": 255,
+  "g": 177,
+  "b": 174
+ },
+ {
+  "code": "Anchor-25",
+  "name": "Carnation Light",
+  "r": 255,
+  "g": 211,
+  "b": 212
+ },
+ {
+  "code": "Anchor-26",
+  "name": "Carnation Medium Light",
+  "r": 255,
+  "g": 140,
+  "b": 191
+ },
+ {
+  "code": "Anchor-27",
+  "name": "Carnation Medium",
+  "r": 255,
+  "g": 194,
+  "b": 191
+ },
+ {
+  "code": "Anchor-41",
+  "name": "Carmine Rose Medium Light",
+  "r": 243,
+  "g": 149,
+  "b": 157
+ },
+ {
+  "code": "Anchor-28",
+  "name": "Carnation Medium Dark",
+  "r": 204,
+  "g": 51,
+  "b": 119
+ },
+ {
+  "code": "Anchor-29",
+  "name": "Carnation Dark",
+  "r": 230,
+  "g": 0,
+  "b": 102
+ },
+ {
+  "code": "Anchor-31",
+  "name": "Blush Light",
+  "r": 254,
+  "g": 212,
+  "b": 219
+ },
+ {
+  "code": "Anchor-33",
+  "name": "Blush Medium",
+  "r": 255,
+  "g": 128,
+  "b": 109
+ },
+ {
+  "code": "Anchor-35",
+  "name": "Blush Dark",
+  "r": 255,
+  "g": 85,
+  "b": 91
+ },
+ {
+  "code": "Anchor-36",
+  "name": "Blossem Pink Light",
+  "r": 255,
+  "g": 157,
+  "b": 150
+ },
+ {
+  "code": "Anchor-38",
+  "name": "Blossem Pink Dark",
+  "r": 219,
+  "g": 36,
+  "b": 79
+ },
+ {
+  "code": "Anchor-40",
+  "name": "Carmine Rose Light",
+  "r": 255,
+  "g": 109,
+  "b": 115
+ },
+ {
+  "code": "Anchor-42",
+  "name": "Carmine Rose Medium",
+  "r": 214,
+  "g": 43,
+  "b": 91
+ },
+ {
+  "code": "Anchor-43",
+  "name": "Carmine Rose Medium Dark",
+  "r": 166,
+  "g": 0,
+  "b": 91
+ },
+ {
+  "code": "Anchor-45",
+  "name": "Carmine Rose Dark",
+  "r": 162,
+  "g": 0,
+  "b": 88
+ },
+ {
+  "code": "Anchor-46",
+  "name": "Crimson Red",
+  "r": 213,
+  "g": 39,
+  "b": 86
+ },
+ {
+  "code": "Anchor-47",
+  "name": "Carmine Red",
+  "r": 231,
+  "g": 18,
+  "b": 97
+ },
+ {
+  "code": "Anchor-48",
+  "name": "China Rose Very Light",
+  "r": 255,
+  "g": 234,
+  "b": 235
+ },
+ {
+  "code": "Anchor-49",
+  "name": "China Rose Light",
+  "r": 255,
+  "g": 213,
+  "b": 216
+ },
+ {
+  "code": "Anchor-50",
+  "name": "China Rose Medium",
+  "r": 255,
+  "g": 204,
+  "b": 208
+ },
+ {
+  "code": "Anchor-52",
+  "name": "China Rose Medium Dark",
+  "r": 233,
+  "g": 109,
+  "b": 115
+ },
+ {
+  "code": "Anchor-54",
+  "name": "Rose Dark China",
+  "r": 255,
+  "g": 109,
+  "b": 115
+ },
+ {
+  "code": "Anchor-55",
+  "name": "Beauty Rose Light",
+  "r": 255,
+  "g": 189,
+  "b": 202
+ },
+ {
+  "code": "Anchor-57",
+  "name": "Beauty Rose Medium",
+  "r": 222,
+  "g": 57,
+  "b": 105
+ },
+ {
+  "code": "Anchor-59",
+  "name": "China Rose",
+  "r": 201,
+  "g": 79,
+  "b": 91
+ },
+ {
+  "code": "Anchor-60",
+  "name": "Magenta Light",
+  "r": 250,
+  "g": 151,
+  "b": 144
+ },
+ {
+  "code": "Anchor-62",
+  "name": "Magenta Medium",
+  "r": 255,
+  "g": 115,
+  "b": 140
+ },
+ {
+  "code": "Anchor-63",
+  "name": "Magenta Dark",
+  "r": 231,
+  "g": 84,
+  "b": 122
+ },
+ {
+  "code": "Anchor-65",
+  "name": "Rose Very Dark Antique",
+  "r": 201,
+  "g": 79,
+  "b": 91
+ },
+ {
+  "code": "Anchor-66",
+  "name": "Raspberry Light",
+  "r": 250,
+  "g": 151,
+  "b": 144
+ },
+ {
+  "code": "Anchor-68",
+  "name": "Raspberry Medium Light",
+  "r": 203,
+  "g": 78,
+  "b": 97
+ },
+ {
+  "code": "Anchor-72",
+  "name": "Raspberry Very Dark",
+  "r": 230,
+  "g": 0,
+  "b": 102
+ },
+ {
+  "code": "Anchor-73",
+  "name": "Antique Rose Very Light",
+  "r": 255,
+  "g": 233,
+  "b": 233
+ },
+ {
+  "code": "Anchor-74",
+  "name": "Antique Rose Light",
+  "r": 255,
+  "g": 214,
+  "b": 209
+ },
+ {
+  "code": "Anchor-76",
+  "name": "Antique Rose Medium",
+  "r": 203,
+  "g": 78,
+  "b": 97
+ },
+ {
+  "code": "Anchor-75",
+  "name": "Antique Rose Medium Light",
+  "r": 255,
+  "g": 154,
+  "b": 148
+ },
+ {
+  "code": "Anchor-77",
+  "name": "Antique Rose Medium Dark",
+  "r": 203,
+  "g": 78,
+  "b": 97
+ },
+ {
+  "code": "Anchor-78",
+  "name": "Antique Rose Dark",
+  "r": 171,
+  "g": 22,
+  "b": 95
+ },
+ {
+  "code": "Anchor-85",
+  "name": "Orchid Light",
+  "r": 255,
+  "g": 214,
+  "b": 229
+ },
+ {
+  "code": "Anchor-86",
+  "name": "Orchid Medium Light",
+  "r": 247,
+  "g": 152,
+  "b": 182
+ },
+ {
+  "code": "Anchor-87",
+  "name": "Orchid Medium",
+  "r": 231,
+  "g": 79,
+  "b": 134
+ },
+ {
+  "code": "Anchor-88",
+  "name": "Orchid Medium Dark",
+  "r": 219,
+  "g": 55,
+  "b": 121
+ },
+ {
+  "code": "Anchor-89",
+  "name": "Orchid Dark",
+  "r": 171,
+  "g": 22,
+  "b": 95
+ },
+ {
+  "code": "Anchor-90",
+  "name": "Plum Light",
+  "r": 204,
+  "g": 163,
+  "b": 204
+ },
+ {
+  "code": "Anchor-92",
+  "name": "Plum Medium",
+  "r": 160,
+  "g": 100,
+  "b": 146
+ },
+ {
+  "code": "Anchor-94",
+  "name": "Plum Dark",
+  "r": 171,
+  "g": 22,
+  "b": 95
+ },
+ {
+  "code": "Anchor-95",
+  "name": "Violet Very Light",
+  "r": 255,
+  "g": 214,
+  "b": 229
+ },
+ {
+  "code": "Anchor-96",
+  "name": "Violet Light",
+  "r": 247,
+  "g": 152,
+  "b": 182
+ },
+ {
+  "code": "Anchor-97",
+  "name": "Violet Medium Light",
+  "r": 243,
+  "g": 206,
+  "b": 225
+ },
+ {
+  "code": "Anchor-98",
+  "name": "Violet Medium",
+  "r": 160,
+  "g": 100,
+  "b": 146
+ },
+ {
+  "code": "Anchor-99",
+  "name": "Violet",
+  "r": 146,
+  "g": 85,
+  "b": 130
+ },
+ {
+  "code": "Anchor-100",
+  "name": "Violet Medium Dark",
+  "r": 61,
+  "g": 0,
+  "b": 103
+ },
+ {
+  "code": "Anchor-101",
+  "name": "Violet Dark",
+  "r": 109,
+  "g": 18,
+  "b": 97
+ },
+ {
+  "code": "Anchor-102",
+  "name": "Violet Very Dark",
+  "r": 109,
+  "g": 18,
+  "b": 97
+ },
+ {
+  "code": "Anchor-103",
+  "name": "Very Light Plum",
+  "r": 243,
+  "g": 218,
+  "b": 228
+ },
+ {
+  "code": "Anchor-108",
+  "name": "Lavender Light",
+  "r": 236,
+  "g": 207,
+  "b": 225
+ },
+ {
+  "code": "Anchor-109",
+  "name": "Lavender Medium Light",
+  "r": 206,
+  "g": 148,
+  "b": 186
+ },
+ {
+  "code": "Anchor-110",
+  "name": "Lavender Medium",
+  "r": 148,
+  "g": 91,
+  "b": 128
+ },
+ {
+  "code": "Anchor-117",
+  "name": "Thistle Light",
+  "r": 145,
+  "g": 180,
+  "b": 197
+ },
+ {
+  "code": "Anchor-118",
+  "name": "Thistle Medium",
+  "r": 162,
+  "g": 121,
+  "b": 164
+ },
+ {
+  "code": "Anchor-119",
+  "name": "Thistle Dark",
+  "r": 127,
+  "g": 84,
+  "b": 130
+ },
+ {
+  "code": "Anchor-120",
+  "name": "Bleuberry Light",
+  "r": 230,
+  "g": 236,
+  "b": 232
+ },
+ {
+  "code": "Anchor-121",
+  "name": "Bleuberry Medium Light",
+  "r": 187,
+  "g": 208,
+  "b": 218
+ },
+ {
+  "code": "Anchor-122",
+  "name": "Medium Bleuberry",
+  "r": 119,
+  "g": 89,
+  "b": 179
+ },
+ {
+  "code": "Anchor-123",
+  "name": "Bleuberry Dark",
+  "r": 71,
+  "g": 55,
+  "b": 93
+ },
+ {
+  "code": "Anchor-127",
+  "name": "Indigo",
+  "r": 0,
+  "g": 0,
+  "b": 73
+ },
+ {
+  "code": "Anchor-128",
+  "name": "Cobalt Bleu Light",
+  "r": 247,
+  "g": 246,
+  "b": 248
+ },
+ {
+  "code": "Anchor-129",
+  "name": "Cobalt Bleu",
+  "r": 202,
+  "g": 226,
+  "b": 229
+ },
+ {
+  "code": "Anchor-130",
+  "name": "Cobalt Bleu Medium Light",
+  "r": 190,
+  "g": 193,
+  "b": 205
+ },
+ {
+  "code": "Anchor-131",
+  "name": "Cobalt Bleu Medium",
+  "r": 103,
+  "g": 115,
+  "b": 141
+ },
+ {
+  "code": "Anchor-132",
+  "name": "Cobalt Bleu Medium Dark",
+  "r": 30,
+  "g": 66,
+  "b": 99
+ },
+ {
+  "code": "Anchor-133",
+  "name": "Cobalt Bleu Dark",
+  "r": 30,
+  "g": 58,
+  "b": 95
+ },
+ {
+  "code": "Anchor-134",
+  "name": "Cobalt Bleu Very Dark",
+  "r": 30,
+  "g": 54,
+  "b": 85
+ },
+ {
+  "code": "Anchor-136",
+  "name": "Wedgewood Light",
+  "r": 132,
+  "g": 156,
+  "b": 182
+ },
+ {
+  "code": "Anchor-137",
+  "name": "Wedgewood Medium",
+  "r": 103,
+  "g": 115,
+  "b": 141
+ },
+ {
+  "code": "Anchor-139",
+  "name": "Wedgewood Dark",
+  "r": 30,
+  "g": 66,
+  "b": 99
+ },
+ {
+  "code": "Anchor-140",
+  "name": "Copen Bleu Light",
+  "r": 158,
+  "g": 176,
+  "b": 206
+ },
+ {
+  "code": "Anchor-142",
+  "name": "Copen Bleu Medium",
+  "r": 103,
+  "g": 115,
+  "b": 141
+ },
+ {
+  "code": "Anchor-143",
+  "name": "Copen Bleu Dark",
+  "r": 30,
+  "g": 66,
+  "b": 99
+ },
+ {
+  "code": "Anchor-144",
+  "name": "Delft Bleu Very Light",
+  "r": 233,
+  "g": 238,
+  "b": 233
+ },
+ {
+  "code": "Anchor-145",
+  "name": "Light Delft Bleu",
+  "r": 132,
+  "g": 156,
+  "b": 182
+ },
+ {
+  "code": "Anchor-146",
+  "name": "Delft Bleu",
+  "r": 103,
+  "g": 115,
+  "b": 141
+ },
+ {
+  "code": "Anchor-147",
+  "name": "Delft Bleu Medium Light",
+  "r": 30,
+  "g": 66,
+  "b": 99
+ },
+ {
+  "code": "Anchor-148",
+  "name": "Delft Bleu Medium",
+  "r": 0,
+  "g": 79,
+  "b": 97
+ },
+ {
+  "code": "Anchor-149",
+  "name": "Delft Bleu Medium Dark",
+  "r": 36,
+  "g": 73,
+  "b": 103
+ },
+ {
+  "code": "Anchor-150",
+  "name": "Delft Bleu Dark",
+  "r": 36,
+  "g": 73,
+  "b": 103
+ },
+ {
+  "code": "Anchor-152",
+  "name": "Delft Bleu Very Dark",
+  "r": 0,
+  "g": 0,
+  "b": 49
+ },
+ {
+  "code": "Anchor-158",
+  "name": "Sapphire Very Light",
+  "r": 240,
+  "g": 247,
+  "b": 239
+ },
+ {
+  "code": "Anchor-160",
+  "name": "Sapphire Medium Light",
+  "r": 213,
+  "g": 231,
+  "b": 232
+ },
+ {
+  "code": "Anchor-161",
+  "name": "Sapphire Medium",
+  "r": 175,
+  "g": 195,
+  "b": 205
+ },
+ {
+  "code": "Anchor-162",
+  "name": "Sapphire Medium Dark",
+  "r": 16,
+  "g": 127,
+  "b": 135
+ },
+ {
+  "code": "Anchor-164",
+  "name": "Sapphire Dark",
+  "r": 71,
+  "g": 97,
+  "b": 116
+ },
+ {
+  "code": "Anchor-167",
+  "name": "Surf Bleu Very Light",
+  "r": 24,
+  "g": 101,
+  "b": 111
+ },
+ {
+  "code": "Anchor-168",
+  "name": "Surf Bleu Light",
+  "r": 128,
+  "g": 167,
+  "b": 160
+ },
+ {
+  "code": "Anchor-169",
+  "name": "Surf Bleu Medium",
+  "r": 30,
+  "g": 130,
+  "b": 133
+ },
+ {
+  "code": "Anchor-170",
+  "name": "Surf Bleu Dark",
+  "r": 24,
+  "g": 128,
+  "b": 134
+ },
+ {
+  "code": "Anchor-175",
+  "name": "Ocean Bleu Light",
+  "r": 187,
+  "g": 208,
+  "b": 218
+ },
+ {
+  "code": "Anchor-176",
+  "name": "Ocean Bleu",
+  "r": 147,
+  "g": 139,
+  "b": 164
+ },
+ {
+  "code": "Anchor-177",
+  "name": "Ocean Bleu Medium",
+  "r": 128,
+  "g": 96,
+  "b": 191
+ },
+ {
+  "code": "Anchor-178",
+  "name": "Ocean Bleu Dark",
+  "r": 71,
+  "g": 55,
+  "b": 93
+ },
+ {
+  "code": "Anchor-185",
+  "name": "Sea Green Light",
+  "r": 208,
+  "g": 224,
+  "b": 210
+ },
+ {
+  "code": "Anchor-186",
+  "name": "Sea Green Medium Light",
+  "r": 171,
+  "g": 206,
+  "b": 177
+ },
+ {
+  "code": "Anchor-187",
+  "name": "Sea Green Medium",
+  "r": 0,
+  "g": 160,
+  "b": 130
+ },
+ {
+  "code": "Anchor-188",
+  "name": "Sea Green Medium Dark",
+  "r": 83,
+  "g": 166,
+  "b": 130
+ },
+ {
+  "code": "Anchor-189",
+  "name": "Sea Green Dark",
+  "r": 14,
+  "g": 140,
+  "b": 86
+ },
+ {
+  "code": "Anchor-203",
+  "name": "Mint Green Light",
+  "r": 170,
+  "g": 213,
+  "b": 164
+ },
+ {
+  "code": "Anchor-204",
+  "name": "Mint Green Medium",
+  "r": 153,
+  "g": 188,
+  "b": 149
+ },
+ {
+  "code": "Anchor-205",
+  "name": "Mint Green Dark",
+  "r": 49,
+  "g": 128,
+  "b": 97
+ },
+ {
+  "code": "Anchor-206",
+  "name": "Spruce Light",
+  "r": 214,
+  "g": 230,
+  "b": 204
+ },
+ {
+  "code": "Anchor-208",
+  "name": "Spruce Medium Light",
+  "r": 182,
+  "g": 212,
+  "b": 180
+ },
+ {
+  "code": "Anchor-209",
+  "name": "Spruce",
+  "r": 115,
+  "g": 158,
+  "b": 115
+ },
+ {
+  "code": "Anchor-210",
+  "name": "Spruce Medium",
+  "r": 97,
+  "g": 134,
+  "b": 97
+ },
+ {
+  "code": "Anchor-212",
+  "name": "Spruce Dark",
+  "r": 59,
+  "g": 96,
+  "b": 76
+ },
+ {
+  "code": "Anchor-213",
+  "name": "Juniper Very Light",
+  "r": 206,
+  "g": 221,
+  "b": 193
+ },
+ {
+  "code": "Anchor-214",
+  "name": "Juniper Light",
+  "r": 181,
+  "g": 206,
+  "b": 162
+ },
+ {
+  "code": "Anchor-215",
+  "name": "Juniper Medium Light",
+  "r": 138,
+  "g": 153,
+  "b": 120
+ },
+ {
+  "code": "Anchor-216",
+  "name": "Juniper Medium",
+  "r": 97,
+  "g": 134,
+  "b": 97
+ },
+ {
+  "code": "Anchor-217",
+  "name": "Juniper Medium Dark",
+  "r": 95,
+  "g": 112,
+  "b": 91
+ },
+ {
+  "code": "Anchor-218",
+  "name": "Juniper Dark",
+  "r": 85,
+  "g": 95,
+  "b": 82
+ },
+ {
+  "code": "Anchor-225",
+  "name": "Emerald Light",
+  "r": 79,
+  "g": 121,
+  "b": 66
+ },
+ {
+  "code": "Anchor-226",
+  "name": "Emerald Medium Light",
+  "r": 79,
+  "g": 121,
+  "b": 66
+ },
+ {
+  "code": "Anchor-227",
+  "name": "Emerald Medium",
+  "r": 79,
+  "g": 108,
+  "b": 69
+ },
+ {
+  "code": "Anchor-228",
+  "name": "Emerald Medium Dark",
+  "r": 0,
+  "g": 96,
+  "b": 47
+ },
+ {
+  "code": "Anchor-229",
+  "name": "Emerald Dark",
+  "r": 48,
+  "g": 116,
+  "b": 91
+ },
+ {
+  "code": "Anchor-231",
+  "name": "Rose Grey Light",
+  "r": 235,
+  "g": 207,
+  "b": 185
+ },
+ {
+  "code": "Anchor-232",
+  "name": "Rose Grey Medium",
+  "r": 210,
+  "g": 185,
+  "b": 175
+ },
+ {
+  "code": "Anchor-233",
+  "name": "Rose Grey",
+  "r": 179,
+  "g": 151,
+  "b": 143
+ },
+ {
+  "code": "Anchor-234",
+  "name": "Charcoal Grey Light",
+  "r": 232,
+  "g": 232,
+  "b": 229
+ },
+ {
+  "code": "Anchor-235",
+  "name": "Charcoal Grey Medium",
+  "r": 167,
+  "g": 139,
+  "b": 136
+ },
+ {
+  "code": "Anchor-236",
+  "name": "Charcoal Grey",
+  "r": 81,
+  "g": 76,
+  "b": 83
+ },
+ {
+  "code": "Anchor-238",
+  "name": "Medium Spring Dark Grey",
+  "r": 121,
+  "g": 144,
+  "b": 76
+ },
+ {
+  "code": "Anchor-239",
+  "name": "Spring Grey Dark",
+  "r": 79,
+  "g": 121,
+  "b": 66
+ },
+ {
+  "code": "Anchor-240",
+  "name": "Grass Green Light",
+  "r": 206,
+  "g": 213,
+  "b": 176
+ },
+ {
+  "code": "Anchor-241",
+  "name": "Grass Green",
+  "r": 161,
+  "g": 196,
+  "b": 125
+ },
+ {
+  "code": "Anchor-242",
+  "name": "Grass Green Medium Light",
+  "r": 151,
+  "g": 183,
+  "b": 110
+ },
+ {
+  "code": "Anchor-243",
+  "name": "Grass Green Medium",
+  "r": 134,
+  "g": 145,
+  "b": 110
+ },
+ {
+  "code": "Anchor-244",
+  "name": "Grass Green Medium Dark",
+  "r": 83,
+  "g": 97,
+  "b": 73
+ },
+ {
+  "code": "Anchor-245",
+  "name": "Grass Green Dark",
+  "r": 83,
+  "g": 97,
+  "b": 73
+ },
+ {
+  "code": "Anchor-246",
+  "name": "Grass Green Very Dark",
+  "r": 58,
+  "g": 82,
+  "b": 65
+ },
+ {
+  "code": "Anchor-253",
+  "name": "Parrot Green Very Light",
+  "r": 240,
+  "g": 255,
+  "b": 200
+ },
+ {
+  "code": "Anchor-254",
+  "name": "Parrot Green Light",
+  "r": 238,
+  "g": 255,
+  "b": 182
+ },
+ {
+  "code": "Anchor-255",
+  "name": "Parrot Green Medium Light",
+  "r": 185,
+  "g": 200,
+  "b": 102
+ },
+ {
+  "code": "Anchor-256",
+  "name": "Parrot Green Medium",
+  "r": 143,
+  "g": 163,
+  "b": 89
+ },
+ {
+  "code": "Anchor-257",
+  "name": "Parrot Green Medium Dark",
+  "r": 98,
+  "g": 119,
+  "b": 57
+ },
+ {
+  "code": "Anchor-258",
+  "name": "Parrot Green Dark",
+  "r": 78,
+  "g": 95,
+  "b": 57
+ },
+ {
+  "code": "Anchor-259",
+  "name": "Loden Green Very Light",
+  "r": 231,
+  "g": 249,
+  "b": 203
+ },
+ {
+  "code": "Anchor-260",
+  "name": "Loden Green Light",
+  "r": 161,
+  "g": 167,
+  "b": 135
+ },
+ {
+  "code": "Anchor-261",
+  "name": "Loden Green Medium Light",
+  "r": 187,
+  "g": 179,
+  "b": 148
+ },
+ {
+  "code": "Anchor-262",
+  "name": "Loden Green Medium",
+  "r": 137,
+  "g": 141,
+  "b": 114
+ },
+ {
+  "code": "Anchor-263",
+  "name": "Loden Green Dark",
+  "r": 96,
+  "g": 95,
+  "b": 84
+ },
+ {
+  "code": "Anchor-264",
+  "name": "Avocado Very Light",
+  "r": 234,
+  "g": 249,
+  "b": 194
+ },
+ {
+  "code": "Anchor-265",
+  "name": "Avocado Light",
+  "r": 225,
+  "g": 249,
+  "b": 190
+ },
+ {
+  "code": "Anchor-266",
+  "name": "Light Avocado Medium",
+  "r": 176,
+  "g": 187,
+  "b": 140
+ },
+ {
+  "code": "Anchor-267",
+  "name": "Avocado Medium",
+  "r": 116,
+  "g": 114,
+  "b": 92
+ },
+ {
+  "code": "Anchor-268",
+  "name": "Avocado Medium Dark",
+  "r": 73,
+  "g": 86,
+  "b": 55
+ },
+ {
+  "code": "Anchor-269",
+  "name": "Avocado Dark",
+  "r": 69,
+  "g": 69,
+  "b": 49
+ },
+ {
+  "code": "Anchor-271",
+  "name": "Soft Carnation",
+  "r": 248,
+  "g": 247,
+  "b": 221
+ },
+ {
+  "code": "Anchor-273",
+  "name": "Stone Grey Dark",
+  "r": 113,
+  "g": 113,
+  "b": 113
+ },
+ {
+  "code": "Anchor-274",
+  "name": "Bleu Mist Light",
+  "r": 225,
+  "g": 224,
+  "b": 216
+ },
+ {
+  "code": "Anchor-275",
+  "name": "Citrus Ultra Light",
+  "r": 246,
+  "g": 234,
+  "b": 219
+ },
+ {
+  "code": "Anchor-276",
+  "name": "Pearl",
+  "r": 239,
+  "g": 214,
+  "b": 188
+ },
+ {
+  "code": "Anchor-277",
+  "name": "Desert Very Dark",
+  "r": 136,
+  "g": 95,
+  "b": 18
+ },
+ {
+  "code": "Anchor-278",
+  "name": "Olive Green Light",
+  "r": 206,
+  "g": 244,
+  "b": 7
+ },
+ {
+  "code": "Anchor-279",
+  "name": "Olive Green Medium Light",
+  "r": 186,
+  "g": 196,
+  "b": 5
+ },
+ {
+  "code": "Anchor-280",
+  "name": "Olive Green Medium",
+  "r": 158,
+  "g": 158,
+  "b": 7
+ },
+ {
+  "code": "Anchor-281",
+  "name": "Olive Green Dark",
+  "r": 112,
+  "g": 112,
+  "b": 20
+ },
+ {
+  "code": "Anchor-288",
+  "name": "Canary Yellow Light",
+  "r": 255,
+  "g": 255,
+  "b": 190
+ },
+ {
+  "code": "Anchor-289",
+  "name": "Canary Yellow Medium Light",
+  "r": 255,
+  "g": 231,
+  "b": 109
+ },
+ {
+  "code": "Anchor-290",
+  "name": "Canary Yellow Medium",
+  "r": 255,
+  "g": 176,
+  "b": 0
+ },
+ {
+  "code": "Anchor-291",
+  "name": "Canary Yellow Dark",
+  "r": 255,
+  "g": 176,
+  "b": 0
+ },
+ {
+  "code": "Anchor-292",
+  "name": "Jonquil Very Light",
+  "r": 255,
+  "g": 255,
+  "b": 220
+ },
+ {
+  "code": "Anchor-293",
+  "name": "Jonquil Light",
+  "r": 255,
+  "g": 235,
+  "b": 168
+ },
+ {
+  "code": "Anchor-295",
+  "name": "Jonquil Medium Light",
+  "r": 255,
+  "g": 224,
+  "b": 128
+ },
+ {
+  "code": "Anchor-297",
+  "name": "Jonquil Medium",
+  "r": 255,
+  "g": 194,
+  "b": 67
+ },
+ {
+  "code": "Anchor-298",
+  "name": "Jonquil Dark",
+  "r": 255,
+  "g": 146,
+  "b": 0
+ },
+ {
+  "code": "Anchor-300",
+  "name": "Citrus Light",
+  "r": 255,
+  "g": 240,
+  "b": 197
+ },
+ {
+  "code": "Anchor-301",
+  "name": "Citrus",
+  "r": 255,
+  "g": 239,
+  "b": 170
+ },
+ {
+  "code": "Anchor-302",
+  "name": "Citrus Medium Light",
+  "r": 255,
+  "g": 230,
+  "b": 146
+ },
+ {
+  "code": "Anchor-303",
+  "name": "Citrus Medium",
+  "r": 255,
+  "g": 183,
+  "b": 85
+ },
+ {
+  "code": "Anchor-304",
+  "name": "Citrus Dark",
+  "r": 255,
+  "g": 142,
+  "b": 4
+ },
+ {
+  "code": "Anchor-305",
+  "name": "Topaz Light",
+  "r": 255,
+  "g": 200,
+  "b": 124
+ },
+ {
+  "code": "Anchor-306",
+  "name": "Topaz Medium Light",
+  "r": 225,
+  "g": 146,
+  "b": 85
+ },
+ {
+  "code": "Anchor-307",
+  "name": "Topaz Medium",
+  "r": 204,
+  "g": 119,
+  "b": 66
+ },
+ {
+  "code": "Anchor-308",
+  "name": "Topaz Medium Dark",
+  "r": 181,
+  "g": 107,
+  "b": 56
+ },
+ {
+  "code": "Anchor-309",
+  "name": "Topaz Dark",
+  "r": 181,
+  "g": 98,
+  "b": 46
+ },
+ {
+  "code": "Anchor-310",
+  "name": "Topaz Very Dark",
+  "r": 178,
+  "g": 103,
+  "b": 70
+ },
+ {
+  "code": "Anchor-311",
+  "name": "Tangerine Very Light",
+  "r": 255,
+  "g": 204,
+  "b": 128
+ },
+ {
+  "code": "Anchor-313",
+  "name": "Tangerine Light",
+  "r": 255,
+  "g": 181,
+  "b": 105
+ },
+ {
+  "code": "Anchor-314",
+  "name": "Tangerine Medium Light",
+  "r": 255,
+  "g": 142,
+  "b": 4
+ },
+ {
+  "code": "Anchor-316",
+  "name": "Tangerine Dark",
+  "r": 255,
+  "g": 106,
+  "b": 0
+ },
+ {
+  "code": "Anchor-323",
+  "name": "Apricot Light",
+  "r": 255,
+  "g": 146,
+  "b": 109
+ },
+ {
+  "code": "Anchor-326",
+  "name": "Apricot Dark",
+  "r": 200,
+  "g": 36,
+  "b": 43
+ },
+ {
+  "code": "Anchor-328",
+  "name": "Melon Light",
+  "r": 255,
+  "g": 172,
+  "b": 162
+ },
+ {
+  "code": "Anchor-329",
+  "name": "Melon Medium",
+  "r": 255,
+  "g": 123,
+  "b": 103
+ },
+ {
+  "code": "Anchor-330",
+  "name": "Melon Dark Medium",
+  "r": 255,
+  "g": 91,
+  "b": 0
+ },
+ {
+  "code": "Anchor-332",
+  "name": "Blaze Light",
+  "r": 244,
+  "g": 73,
+  "b": 0
+ },
+ {
+  "code": "Anchor-333",
+  "name": "Blaze Medium Light",
+  "r": 206,
+  "g": 43,
+  "b": 0
+ },
+ {
+  "code": "Anchor-334",
+  "name": "Blaze Medium",
+  "r": 255,
+  "g": 0,
+  "b": 0
+ },
+ {
+  "code": "Anchor-335",
+  "name": "Blaze Dark",
+  "r": 255,
+  "g": 0,
+  "b": 0
+ },
+ {
+  "code": "Anchor-336",
+  "name": "Terra Cotta Light",
+  "r": 255,
+  "g": 172,
+  "b": 162
+ },
+ {
+  "code": "Anchor-337",
+  "name": "Terra Cotta Medium Light",
+  "r": 237,
+  "g": 122,
+  "b": 100
+ },
+ {
+  "code": "Anchor-338",
+  "name": "Terra Cotta",
+  "r": 237,
+  "g": 122,
+  "b": 100
+ },
+ {
+  "code": "Anchor-339",
+  "name": "Terra Cotta Medium",
+  "r": 197,
+  "g": 94,
+  "b": 88
+ },
+ {
+  "code": "Anchor-340",
+  "name": "Terra Cotta Medium Dark",
+  "r": 180,
+  "g": 75,
+  "b": 82
+ },
+ {
+  "code": "Anchor-341",
+  "name": "Terra Cotta Dark",
+  "r": 168,
+  "g": 68,
+  "b": 76
+ },
+ {
+  "code": "Anchor-342",
+  "name": "Lilac Light",
+  "r": 243,
+  "g": 218,
+  "b": 228
+ },
+ {
+  "code": "Anchor-343",
+  "name": "Slate Bleu",
+  "r": 194,
+  "g": 209,
+  "b": 206
+ },
+ {
+  "code": "Anchor-347",
+  "name": "Bark Light",
+  "r": 194,
+  "g": 101,
+  "b": 76
+ },
+ {
+  "code": "Anchor-349",
+  "name": "Bark Medium",
+  "r": 209,
+  "g": 102,
+  "b": 84
+ },
+ {
+  "code": "Anchor-351",
+  "name": "Bark Medium Dark",
+  "r": 157,
+  "g": 60,
+  "b": 39
+ },
+ {
+  "code": "Anchor-352",
+  "name": "Bark Dark",
+  "r": 143,
+  "g": 57,
+  "b": 38
+ },
+ {
+  "code": "Anchor-355",
+  "name": "Mocha Medium",
+  "r": 158,
+  "g": 67,
+  "b": 18
+ },
+ {
+  "code": "Anchor-357",
+  "name": "Mocha Dark",
+  "r": 151,
+  "g": 84,
+  "b": 20
+ },
+ {
+  "code": "Anchor-358",
+  "name": "Coffee",
+  "r": 151,
+  "g": 84,
+  "b": 20
+ },
+ {
+  "code": "Anchor-359",
+  "name": "Coffee Medium",
+  "r": 123,
+  "g": 71,
+  "b": 20
+ },
+ {
+  "code": "Anchor-360",
+  "name": "Coffee Dark",
+  "r": 118,
+  "g": 55,
+  "b": 19
+ },
+ {
+  "code": "Anchor-361",
+  "name": "Nutmeg Light",
+  "r": 244,
+  "g": 195,
+  "b": 139
+ },
+ {
+  "code": "Anchor-362",
+  "name": "Nutmeg Medium Light",
+  "r": 238,
+  "g": 171,
+  "b": 121
+ },
+ {
+  "code": "Anchor-373",
+  "name": "Dessert Medium",
+  "r": 191,
+  "g": 157,
+  "b": 105
+ },
+ {
+  "code": "Anchor-374",
+  "name": "Dessert Medium Dark",
+  "r": 140,
+  "g": 91,
+  "b": 43
+ },
+ {
+  "code": "Anchor-375",
+  "name": "Dessert Dark",
+  "r": 153,
+  "g": 92,
+  "b": 48
+ },
+ {
+  "code": "Anchor-376",
+  "name": "Fawn Light",
+  "r": 217,
+  "g": 174,
+  "b": 130
+ },
+ {
+  "code": "Anchor-378",
+  "name": "Fawn Medium",
+  "r": 166,
+  "g": 129,
+  "b": 91
+ },
+ {
+  "code": "Anchor-379",
+  "name": "Fawn Dark",
+  "r": 128,
+  "g": 85,
+  "b": 30
+ },
+ {
+  "code": "Anchor-380",
+  "name": "Fudge",
+  "r": 94,
+  "g": 56,
+  "b": 27
+ },
+ {
+  "code": "Anchor-381",
+  "name": "Fudge Medium",
+  "r": 99,
+  "g": 39,
+  "b": 16
+ },
+ {
+  "code": "Anchor-382",
+  "name": "Fudge Dark",
+  "r": 83,
+  "g": 37,
+  "b": 16
+ },
+ {
+  "code": "Anchor-386",
+  "name": "Citrus Very Light",
+  "r": 255,
+  "g": 250,
+  "b": 204
+ },
+ {
+  "code": "Anchor-387",
+  "name": "Ecru",
+  "r": 255,
+  "g": 236,
+  "b": 191
+ },
+ {
+  "code": "Anchor-388",
+  "name": "Ecru Medium",
+  "r": 219,
+  "g": 194,
+  "b": 164
+ },
+ {
+  "code": "Anchor-390",
+  "name": "Linen Light",
+  "r": 242,
+  "g": 234,
+  "b": 219
+ },
+ {
+  "code": "Anchor-391",
+  "name": "Linen",
+  "r": 239,
+  "g": 219,
+  "b": 190
+ },
+ {
+  "code": "Anchor-392",
+  "name": "Linen Medium",
+  "r": 231,
+  "g": 207,
+  "b": 178
+ },
+ {
+  "code": "Anchor-393",
+  "name": "Linen Dark",
+  "r": 140,
+  "g": 117,
+  "b": 109
+ },
+ {
+  "code": "Anchor-397",
+  "name": "Grey Light",
+  "r": 210,
+  "g": 208,
+  "b": 205
+ },
+ {
+  "code": "Anchor-398",
+  "name": "Grey",
+  "r": 221,
+  "g": 221,
+  "b": 218
+ },
+ {
+  "code": "Anchor-399",
+  "name": "Grey Medium Light",
+  "r": 197,
+  "g": 198,
+  "b": 190
+ },
+ {
+  "code": "Anchor-400",
+  "name": "Grey Medium",
+  "r": 167,
+  "g": 139,
+  "b": 136
+ },
+ {
+  "code": "Anchor-401",
+  "name": "Grey Dark",
+  "r": 85,
+  "g": 85,
+  "b": 89
+ },
+ {
+  "code": "Anchor-403",
+  "name": "Black",
+  "r": 0,
+  "g": 0,
+  "b": 0
+ },
+ {
+  "code": "Anchor-410",
+  "name": "Electric Bleu Dark",
+  "r": 0,
+  "g": 123,
+  "b": 134
+ },
+ {
+  "code": "Anchor-433",
+  "name": "Electric Bleu",
+  "r": 170,
+  "g": 222,
+  "b": 225
+ },
+ {
+  "code": "Anchor-681",
+  "name": "Forest Dark",
+  "r": 85,
+  "g": 73,
+  "b": 0
+ },
+ {
+  "code": "Anchor-683",
+  "name": "Turf Green",
+  "r": 43,
+  "g": 57,
+  "b": 41
+ },
+ {
+  "code": "Anchor-778",
+  "name": "Flesh Light",
+  "r": 255,
+  "g": 220,
+  "b": 193
+ },
+ {
+  "code": "Anchor-779",
+  "name": "Bleu Mist Medium Dark",
+  "r": 92,
+  "g": 110,
+  "b": 108
+ },
+ {
+  "code": "Anchor-830",
+  "name": "Sierra Very Light",
+  "r": 230,
+  "g": 191,
+  "b": 136
+ },
+ {
+  "code": "Anchor-831",
+  "name": "Sierra Light",
+  "r": 219,
+  "g": 176,
+  "b": 122
+ },
+ {
+  "code": "Anchor-832",
+  "name": "Sierra Medium",
+  "r": 203,
+  "g": 152,
+  "b": 103
+ },
+ {
+  "code": "Anchor-842",
+  "name": "Fern Green Light",
+  "r": 204,
+  "g": 196,
+  "b": 129
+ },
+ {
+  "code": "Anchor-843",
+  "name": "Fern Green",
+  "r": 171,
+  "g": 170,
+  "b": 89
+ },
+ {
+  "code": "Anchor-844",
+  "name": "Fern Green Medium",
+  "r": 150,
+  "g": 140,
+  "b": 40
+ },
+ {
+  "code": "Anchor-845",
+  "name": "Fern Green Medium Dark",
+  "r": 132,
+  "g": 119,
+  "b": 17
+ },
+ {
+  "code": "Anchor-846",
+  "name": "Fern Green Dark",
+  "r": 123,
+  "g": 119,
+  "b": 17
+ },
+ {
+  "code": "Anchor-847",
+  "name": "Bleu Mist Very Light",
+  "r": 233,
+  "g": 233,
+  "b": 223
+ },
+ {
+  "code": "Anchor-848",
+  "name": "Bleu Mist",
+  "r": 200,
+  "g": 198,
+  "b": 194
+ },
+ {
+  "code": "Anchor-849",
+  "name": "Bleu Mist Medium Light",
+  "r": 200,
+  "g": 198,
+  "b": 194
+ },
+ {
+  "code": "Anchor-850",
+  "name": "Bleu Mist Medium",
+  "r": 96,
+  "g": 116,
+  "b": 115
+ },
+ {
+  "code": "Anchor-851",
+  "name": "Bleu Mist Dark",
+  "r": 86,
+  "g": 99,
+  "b": 100
+ },
+ {
+  "code": "Anchor-852",
+  "name": "Turf Very Light",
+  "r": 255,
+  "g": 236,
+  "b": 211
+ },
+ {
+  "code": "Anchor-853",
+  "name": "Turf Light",
+  "r": 203,
+  "g": 162,
+  "b": 107
+ },
+ {
+  "code": "Anchor-854",
+  "name": "Turf Medium Light",
+  "r": 196,
+  "g": 155,
+  "b": 100
+ },
+ {
+  "code": "Anchor-855",
+  "name": "Turf Medium",
+  "r": 184,
+  "g": 138,
+  "b": 87
+ },
+ {
+  "code": "Anchor-856",
+  "name": "Turf Dark",
+  "r": 184,
+  "g": 138,
+  "b": 87
+ },
+ {
+  "code": "Anchor-858",
+  "name": "Laurel Green Light",
+  "r": 189,
+  "g": 197,
+  "b": 151
+ },
+ {
+  "code": "Anchor-859",
+  "name": "Laurel Green",
+  "r": 172,
+  "g": 183,
+  "b": 142
+ },
+ {
+  "code": "Anchor-860",
+  "name": "Laurel Green Medium Light",
+  "r": 159,
+  "g": 169,
+  "b": 142
+ },
+ {
+  "code": "Anchor-861",
+  "name": "Laurel Green Medium",
+  "r": 67,
+  "g": 63,
+  "b": 47
+ },
+ {
+  "code": "Anchor-862",
+  "name": "Laurel Green Dark",
+  "r": 55,
+  "g": 73,
+  "b": 18
+ },
+ {
+  "code": "Anchor-868",
+  "name": "Flesh Medium",
+  "r": 255,
+  "g": 177,
+  "b": 147
+ },
+ {
+  "code": "Anchor-869",
+  "name": "Amethyst Light",
+  "r": 235,
+  "g": 235,
+  "b": 231
+ },
+ {
+  "code": "Anchor-870",
+  "name": "Amethyst",
+  "r": 225,
+  "g": 205,
+  "b": 200
+ },
+ {
+  "code": "Anchor-871",
+  "name": "Amethyst Medium Light",
+  "r": 190,
+  "g": 155,
+  "b": 167
+ },
+ {
+  "code": "Anchor-872",
+  "name": "Amethyst Medium",
+  "r": 156,
+  "g": 125,
+  "b": 133
+ },
+ {
+  "code": "Anchor-873",
+  "name": "Amethyst Dark",
+  "r": 156,
+  "g": 125,
+  "b": 133
+ },
+ {
+  "code": "Anchor-874",
+  "name": "Saffron Medium",
+  "r": 242,
+  "g": 209,
+  "b": 142
+ },
+ {
+  "code": "Anchor-875",
+  "name": "Pine Light",
+  "r": 182,
+  "g": 242,
+  "b": 216
+ },
+ {
+  "code": "Anchor-876",
+  "name": "Pine",
+  "r": 143,
+  "g": 191,
+  "b": 171
+ },
+ {
+  "code": "Anchor-877",
+  "name": "Pine Medium",
+  "r": 98,
+  "g": 140,
+  "b": 122
+ },
+ {
+  "code": "Anchor-878",
+  "name": "Pine Medium Dark",
+  "r": 67,
+  "g": 85,
+  "b": 73
+ },
+ {
+  "code": "Anchor-879",
+  "name": "Pine Dark",
+  "r": 43,
+  "g": 57,
+  "b": 41
+ },
+ {
+  "code": "Anchor-880",
+  "name": "Copper Light",
+  "r": 255,
+  "g": 229,
+  "b": 188
+ },
+ {
+  "code": "Anchor-881",
+  "name": "Copper",
+  "r": 255,
+  "g": 206,
+  "b": 164
+ },
+ {
+  "code": "Anchor-883",
+  "name": "Copper Medium",
+  "r": 194,
+  "g": 101,
+  "b": 76
+ },
+ {
+  "code": "Anchor-884",
+  "name": "Copper Dark",
+  "r": 197,
+  "g": 94,
+  "b": 88
+ },
+ {
+  "code": "Anchor-885",
+  "name": "Sand Stone Light",
+  "r": 244,
+  "g": 233,
+  "b": 202
+ },
+ {
+  "code": "Anchor-886",
+  "name": "Sand Stone",
+  "r": 255,
+  "g": 231,
+  "b": 182
+ },
+ {
+  "code": "Anchor-887",
+  "name": "Sand Stone Medium Light",
+  "r": 229,
+  "g": 193,
+  "b": 139
+ },
+ {
+  "code": "Anchor-888",
+  "name": "Sand Stone Medium",
+  "r": 216,
+  "g": 151,
+  "b": 105
+ },
+ {
+  "code": "Anchor-889",
+  "name": "Sand Stone Medium Dark",
+  "r": 151,
+  "g": 104,
+  "b": 84
+ },
+ {
+  "code": "Anchor-890",
+  "name": "Light Brass",
+  "r": 243,
+  "g": 176,
+  "b": 128
+ },
+ {
+  "code": "Anchor-891",
+  "name": "Brass",
+  "r": 255,
+  "g": 206,
+  "b": 158
+ },
+ {
+  "code": "Anchor-895",
+  "name": "Rose Wine Medium",
+  "r": 219,
+  "g": 128,
+  "b": 115
+ },
+ {
+  "code": "Anchor-896",
+  "name": "Rose Wine Dark",
+  "r": 184,
+  "g": 75,
+  "b": 77
+ },
+ {
+  "code": "Anchor-897",
+  "name": "Rose Wine Very Dark",
+  "r": 156,
+  "g": 41,
+  "b": 74
+ },
+ {
+  "code": "Anchor-898",
+  "name": "Sierra",
+  "r": 158,
+  "g": 109,
+  "b": 91
+ },
+ {
+  "code": "Anchor-899",
+  "name": "Tawny Light",
+  "r": 206,
+  "g": 175,
+  "b": 144
+ },
+ {
+  "code": "Anchor-900",
+  "name": "Pewter Light",
+  "r": 202,
+  "g": 202,
+  "b": 202
+ },
+ {
+  "code": "Anchor-901",
+  "name": "Brass Medium",
+  "r": 209,
+  "g": 140,
+  "b": 103
+ },
+ {
+  "code": "Anchor-903",
+  "name": "Tawny Medium",
+  "r": 188,
+  "g": 156,
+  "b": 120
+ },
+ {
+  "code": "Anchor-904",
+  "name": "Tawny",
+  "r": 113,
+  "g": 71,
+  "b": 42
+ },
+ {
+  "code": "Anchor-905",
+  "name": "Tawny Dark",
+  "r": 100,
+  "g": 71,
+  "b": 42
+ },
+ {
+  "code": "Anchor-906",
+  "name": "Brass Dark",
+  "r": 130,
+  "g": 90,
+  "b": 8
+ },
+ {
+  "code": "Anchor-907",
+  "name": "Saffron Dark",
+  "r": 178,
+  "g": 119,
+  "b": 55
+ },
+ {
+  "code": "Anchor-914",
+  "name": "Flesh Medium Dark",
+  "r": 194,
+  "g": 101,
+  "b": 76
+ },
+ {
+  "code": "Anchor-920",
+  "name": "Denim Light",
+  "r": 124,
+  "g": 135,
+  "b": 145
+ },
+ {
+  "code": "Anchor-921",
+  "name": "Denim Medium",
+  "r": 124,
+  "g": 135,
+  "b": 145
+ },
+ {
+  "code": "Anchor-922",
+  "name": "Denim Dark",
+  "r": 102,
+  "g": 122,
+  "b": 140
+ },
+ {
+  "code": "Anchor-923",
+  "name": "Emerald Very Dark",
+  "r": 0,
+  "g": 91,
+  "b": 6
+ },
+ {
+  "code": "Anchor-924",
+  "name": "Olive Green Very Dark",
+  "r": 140,
+  "g": 103,
+  "b": 0
+ },
+ {
+  "code": "Anchor-925",
+  "name": "Tangerine Very Dark",
+  "r": 255,
+  "g": 115,
+  "b": 97
+ },
+ {
+  "code": "Anchor-926",
+  "name": "Ecru Very Light",
+  "r": 245,
+  "g": 240,
+  "b": 219
+ },
+ {
+  "code": "Anchor-928",
+  "name": "Larkspur Light",
+  "r": 227,
+  "g": 234,
+  "b": 230
+ },
+ {
+  "code": "Anchor-933",
+  "name": "Fawn Very Light",
+  "r": 239,
+  "g": 214,
+  "b": 188
+ },
+ {
+  "code": "Anchor-936",
+  "name": "Fawn Very Dark",
+  "r": 162,
+  "g": 77,
+  "b": 52
+ },
+ {
+  "code": "Anchor-939",
+  "name": "Stormy Bleu Medium",
+  "r": 158,
+  "g": 176,
+  "b": 206
+ },
+ {
+  "code": "Anchor-940",
+  "name": "Stormy Bleu Medium Dark",
+  "r": 71,
+  "g": 97,
+  "b": 116
+ },
+ {
+  "code": "Anchor-941",
+  "name": "Stormy Bleu Very Dark",
+  "r": 97,
+  "g": 97,
+  "b": 128
+ },
+ {
+  "code": "Anchor-942",
+  "name": "Wheat Light",
+  "r": 244,
+  "g": 195,
+  "b": 139
+ },
+ {
+  "code": "Anchor-943",
+  "name": "Wheat Medium",
+  "r": 237,
+  "g": 172,
+  "b": 123
+ },
+ {
+  "code": "Anchor-944",
+  "name": "Wheat Dark",
+  "r": 153,
+  "g": 92,
+  "b": 48
+ },
+ {
+  "code": "Anchor-945",
+  "name": "Harvest Medium",
+  "r": 242,
+  "g": 209,
+  "b": 142
+ },
+ {
+  "code": "Anchor-956",
+  "name": "Harvest Light",
+  "r": 219,
+  "g": 176,
+  "b": 122
+ },
+ {
+  "code": "Anchor-968",
+  "name": "Wineberry Light",
+  "r": 255,
+  "g": 199,
+  "b": 184
+ },
+ {
+  "code": "Anchor-969",
+  "name": "Wineberry Medium",
+  "r": 219,
+  "g": 128,
+  "b": 115
+ },
+ {
+  "code": "Anchor-970",
+  "name": "Wineberry Medium Dark",
+  "r": 203,
+  "g": 78,
+  "b": 97
+ },
+ {
+  "code": "Anchor-972",
+  "name": "Wineberry Dark",
+  "r": 161,
+  "g": 0,
+  "b": 72
+ },
+ {
+  "code": "Anchor-975",
+  "name": "Sea Bleu Light",
+  "r": 237,
+  "g": 247,
+  "b": 238
+ },
+ {
+  "code": "Anchor-976",
+  "name": "Sea Bleu Medium Light",
+  "r": 194,
+  "g": 209,
+  "b": 206
+ },
+ {
+  "code": "Anchor-977",
+  "name": "Sea Bleu Medium",
+  "r": 115,
+  "g": 140,
+  "b": 170
+ },
+ {
+  "code": "Anchor-978",
+  "name": "Sea Bleu Medium Dark",
+  "r": 81,
+  "g": 109,
+  "b": 135
+ },
+ {
+  "code": "Anchor-979",
+  "name": "Sea Bleu Dark",
+  "r": 58,
+  "g": 84,
+  "b": 103
+ },
+ {
+  "code": "Anchor-893",
+  "name": "Rose Wine",
+  "r": 255,
+  "g": 199,
+  "b": 176
+ },
+ {
+  "code": "Anchor-1001",
+  "name": "Antique Gold Medium",
+  "r": 246,
+  "g": 141,
+  "b": 57
+ },
+ {
+  "code": "Anchor-1002",
+  "name": "Antique Gold Light",
+  "r": 255,
+  "g": 164,
+  "b": 73
+ },
+ {
+  "code": "Anchor-1003",
+  "name": "Amberglow",
+  "r": 206,
+  "g": 103,
+  "b": 91
+ },
+ {
+  "code": "Anchor-1004",
+  "name": "Apricot Very Dark",
+  "r": 197,
+  "g": 94,
+  "b": 88
+ },
+ {
+  "code": "Anchor-1005",
+  "name": "Cherry Red Medium",
+  "r": 179,
+  "g": 0,
+  "b": 91
+ },
+ {
+  "code": "Anchor-1006",
+  "name": "Cherry Red",
+  "r": 188,
+  "g": 0,
+  "b": 97
+ },
+ {
+  "code": "Anchor-1007",
+  "name": "Chicory Dark",
+  "r": 173,
+  "g": 83,
+  "b": 62
+ },
+ {
+  "code": "Anchor-1008",
+  "name": "Chicory Medium",
+  "r": 231,
+  "g": 134,
+  "b": 103
+ },
+ {
+  "code": "Anchor-1009",
+  "name": "Copper Very Light",
+  "r": 255,
+  "g": 250,
+  "b": 224
+ },
+ {
+  "code": "Anchor-1010",
+  "name": "Cinnamon Very Light",
+  "r": 255,
+  "g": 229,
+  "b": 188
+ },
+ {
+  "code": "Anchor-1011",
+  "name": "Flesh Very Light",
+  "r": 255,
+  "g": 243,
+  "b": 231
+ },
+ {
+  "code": "Anchor-1012",
+  "name": "Chickory Light",
+  "r": 251,
+  "g": 227,
+  "b": 209
+ },
+ {
+  "code": "Anchor-1013",
+  "name": "Brick Medium",
+  "r": 237,
+  "g": 122,
+  "b": 100
+ },
+ {
+  "code": "Anchor-1014",
+  "name": "Brick Very Dark",
+  "r": 189,
+  "g": 73,
+  "b": 47
+ },
+ {
+  "code": "Anchor-1015",
+  "name": "Brick Ultra Dark",
+  "r": 191,
+  "g": 64,
+  "b": 36
+ },
+ {
+  "code": "Anchor-1016",
+  "name": "Antique Mauve Light",
+  "r": 255,
+  "g": 199,
+  "b": 196
+ },
+ {
+  "code": "Anchor-1017",
+  "name": "Antique Mauve Medium",
+  "r": 220,
+  "g": 141,
+  "b": 141
+ },
+ {
+  "code": "Anchor-1018",
+  "name": "Antique Mauve Dark",
+  "r": 195,
+  "g": 118,
+  "b": 123
+ },
+ {
+  "code": "Anchor-1019",
+  "name": "Antique Mauve Very Dark",
+  "r": 163,
+  "g": 90,
+  "b": 91
+ },
+ {
+  "code": "Anchor-1020",
+  "name": "Peony Very Light",
+  "r": 253,
+  "g": 229,
+  "b": 217
+ },
+ {
+  "code": "Anchor-1021",
+  "name": "Peony Light",
+  "r": 255,
+  "g": 201,
+  "b": 188
+ },
+ {
+  "code": "Anchor-1022",
+  "name": "Peony Medium Light",
+  "r": 249,
+  "g": 160,
+  "b": 146
+ },
+ {
+  "code": "Anchor-1023",
+  "name": "Peony",
+  "r": 230,
+  "g": 101,
+  "b": 107
+ },
+ {
+  "code": "Anchor-1024",
+  "name": "Peony Medium",
+  "r": 188,
+  "g": 64,
+  "b": 85
+ },
+ {
+  "code": "Anchor-1025",
+  "name": "Peony Medium Dark",
+  "r": 194,
+  "g": 36,
+  "b": 67
+ },
+ {
+  "code": "Anchor-1026",
+  "name": "Wineberry Very Light",
+  "r": 255,
+  "g": 240,
+  "b": 228
+ },
+ {
+  "code": "Anchor-1027",
+  "name": "Rose Wine Medium Dark",
+  "r": 184,
+  "g": 89,
+  "b": 88
+ },
+ {
+  "code": "Anchor-1028",
+  "name": "Raspberry Medium Dark",
+  "r": 161,
+  "g": 53,
+  "b": 79
+ },
+ {
+  "code": "Anchor-1029",
+  "name": "Antique Rose Ultra Dark",
+  "r": 170,
+  "g": 24,
+  "b": 91
+ },
+ {
+  "code": "Anchor-1030",
+  "name": "Thistle Medium Dark",
+  "r": 149,
+  "g": 102,
+  "b": 162
+ },
+ {
+  "code": "Anchor-1031",
+  "name": "Antique Bleu Ultra Light",
+  "r": 237,
+  "g": 247,
+  "b": 247
+ },
+ {
+  "code": "Anchor-1032",
+  "name": "Antique Bleu Very Light",
+  "r": 194,
+  "g": 209,
+  "b": 206
+ },
+ {
+  "code": "Anchor-1033",
+  "name": "Antique Bleu Light",
+  "r": 182,
+  "g": 186,
+  "b": 194
+ },
+ {
+  "code": "Anchor-1034",
+  "name": "Antique Bleu Medium",
+  "r": 124,
+  "g": 135,
+  "b": 145
+ },
+ {
+  "code": "Anchor-1035",
+  "name": "Antique Bleu Dark",
+  "r": 102,
+  "g": 122,
+  "b": 140
+ },
+ {
+  "code": "Anchor-1036",
+  "name": "Antique Bleu Very Dark",
+  "r": 12,
+  "g": 91,
+  "b": 108
+ },
+ {
+  "code": "Anchor-1037",
+  "name": "Sea Bleu Very Light",
+  "r": 248,
+  "g": 248,
+  "b": 252
+ },
+ {
+  "code": "Anchor-1038",
+  "name": "Glacier Bleu Medium",
+  "r": 194,
+  "g": 209,
+  "b": 207
+ },
+ {
+  "code": "Anchor-1039",
+  "name": "Glacier Bleu Medium Dark",
+  "r": 102,
+  "g": 148,
+  "b": 154
+ },
+ {
+  "code": "Anchor-1040",
+  "name": "Pewter Medium",
+  "r": 190,
+  "g": 190,
+  "b": 185
+ },
+ {
+  "code": "Anchor-1041",
+  "name": "Stone Grey Very Dark",
+  "r": 107,
+  "g": 103,
+  "b": 102
+ },
+ {
+  "code": "Anchor-1042",
+  "name": "Pine Very Light",
+  "r": 206,
+  "g": 221,
+  "b": 193
+ },
+ {
+  "code": "Anchor-1043",
+  "name": "Grass Green Very Light",
+  "r": 243,
+  "g": 250,
+  "b": 209
+ },
+ {
+  "code": "Anchor-1044",
+  "name": "Grass Green Ultra Dark",
+  "r": 89,
+  "g": 92,
+  "b": 78
+ },
+ {
+  "code": "Anchor-1045",
+  "name": "Toast Light",
+  "r": 231,
+  "g": 152,
+  "b": 115
+ },
+ {
+  "code": "Anchor-1046",
+  "name": "Toast",
+  "r": 234,
+  "g": 175,
+  "b": 15
+ },
+ {
+  "code": "Anchor-1047",
+  "name": "Cinnamon Light",
+  "r": 255,
+  "g": 190,
+  "b": 164
+ },
+ {
+  "code": "Anchor-1048",
+  "name": "Red Cinnamon",
+  "r": 221,
+  "g": 109,
+  "b": 91
+ },
+ {
+  "code": "Anchor-1049",
+  "name": "Cinnamon",
+  "r": 209,
+  "g": 102,
+  "b": 84
+ },
+ {
+  "code": "Anchor-1050",
+  "name": "Mocha Brown Dark",
+  "r": 113,
+  "g": 71,
+  "b": 42
+ },
+ {
+  "code": "Anchor-1060",
+  "name": "Teal Ultra Light",
+  "r": 204,
+  "g": 255,
+  "b": 255
+ },
+ {
+  "code": "Anchor-1062",
+  "name": "Teal Very Light",
+  "r": 208,
+  "g": 223,
+  "b": 205
+ },
+ {
+  "code": "Anchor-1064",
+  "name": "Teal Light",
+  "r": 128,
+  "g": 151,
+  "b": 132
+ },
+ {
+  "code": "Anchor-1066",
+  "name": "Teal Medium",
+  "r": 0,
+  "g": 153,
+  "b": 153
+ },
+ {
+  "code": "Anchor-1068",
+  "name": "Teal",
+  "r": 0,
+  "g": 107,
+  "b": 107
+ },
+ {
+  "code": "Anchor-1070",
+  "name": "Jade Light",
+  "r": 192,
+  "g": 224,
+  "b": 200
+ },
+ {
+  "code": "Anchor-1072",
+  "name": "Jade Medium Light",
+  "r": 146,
+  "g": 183,
+  "b": 165
+ },
+ {
+  "code": "Anchor-1074",
+  "name": "Jade Medium",
+  "r": 70,
+  "g": 140,
+  "b": 110
+ },
+ {
+  "code": "Anchor-1076",
+  "name": "Jade",
+  "r": 47,
+  "g": 91,
+  "b": 73
+ },
+ {
+  "code": "Anchor-1080",
+  "name": "Taupe Light",
+  "r": 219,
+  "g": 194,
+  "b": 164
+ },
+ {
+  "code": "Anchor-1082",
+  "name": "Taupe Medium Light",
+  "r": 188,
+  "g": 134,
+  "b": 107
+ },
+ {
+  "code": "Anchor-1084",
+  "name": "Taupe",
+  "r": 128,
+  "g": 85,
+  "b": 30
+ },
+ {
+  "code": "Anchor-1086",
+  "name": "Taupe Dark",
+  "r": 109,
+  "g": 66,
+  "b": 39
+ },
+ {
+  "code": "Anchor-1088",
+  "name": "Taupe Very Dark",
+  "r": 94,
+  "g": 56,
+  "b": 27
+ },
+ {
+  "code": "Anchor-1089",
+  "name": "Electric Bleu Medium",
+  "r": 77,
+  "g": 121,
+  "b": 255
+ },
+ {
+  "code": "Anchor-1090",
+  "name": "Electric Bleu Light",
+  "r": 128,
+  "g": 220,
+  "b": 255
+ },
+ {
+  "code": "Anchor-1092",
+  "name": "Sea Green Very Light",
+  "r": 208,
+  "g": 224,
+  "b": 210
+ },
+ {
+  "code": "Anchor-1094",
+  "name": "Beauty Rose Very Light",
+  "r": 255,
+  "g": 207,
+  "b": 214
+ },
+ {
+  "code": "Anchor-1096",
+  "name": "Slate Bleu Light",
+  "r": 237,
+  "g": 247,
+  "b": 247
+ },
+ {
+  "code": "Anchor-1098",
+  "name": "Crimson Red Light",
+  "r": 255,
+  "g": 44,
+  "b": 0
+ },
+ {
+  "code": "Anchor-4146",
+  "name": "Flesh Medium Light",
+  "r": 239,
+  "g": 162,
+  "b": 127
+ },
+ {
+  "code": "Anchor-5975",
+  "name": "Brick Dark",
+  "r": 179,
+  "g": 82,
+  "b": 18
+ },
+ {
+  "code": "Anchor-8581",
+  "name": "Stone Grey",
+  "r": 172,
+  "g": 172,
+  "b": 170
+ },
+ {
+  "code": "Anchor-9046",
+  "name": "Christmas Red",
+  "r": 231,
+  "g": 18,
+  "b": 97
+ },
+ {
+  "code": "Anchor-9159",
+  "name": "Glacier Bleu",
+  "r": 237,
+  "g": 247,
+  "b": 238
+ },
+ {
+  "code": "Anchor-9575",
+  "name": "Bleu Medium Light",
+  "r": 255,
+  "g": 177,
+  "b": 147
+ }
+]
