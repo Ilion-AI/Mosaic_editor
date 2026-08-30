@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv*/
+venv/
+
+# Qt/PySide translations junk
+*.qm
+
+# Test / tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+
+# Build artifacts (kept out of git; produced by build/build.bat)
+build/_work/
+build/_out/
+dist/
+
+# User runtime artifacts
+*.mosaic
+*.mosaic.tmp
+patterns/*/*.json
+patterns/*/*_preview.png
+patterns/library.json

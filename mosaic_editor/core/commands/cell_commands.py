@@ -59,18 +59,20 @@ class PasteCommand(BaseCommand):
         self.data = data
         self.cells = dict(cells)
         self.ax, self.ay = ax, ay
+        self.overwrite = bool(overwrite)
         self.name = name
-        self._deltas = self._build(overwrite)
+        self._deltas = self._build()
 
-    def _build(self, overwrite):
+    def _build(self):
+        """Candidate deltas; transparent buffer cells are skipped."""
         deltas = []
         for (dx, dy), color in self.cells.items():
+            if color is None:
+                continue  # transparent never overwrites (ТЗ 5.3.3)
             x, y = self.ax + dx, self.ay + dy
             if not self.data.in_bounds(x, y):
                 continue
             old = self.data.get_cell(x, y)
-            if old is not None and not overwrite:
-                continue
             deltas.append((x, y, old, color))
         return deltas
 
@@ -83,7 +85,9 @@ class PasteCommand(BaseCommand):
         return sum(1 for x, y, o, _n in self._deltas if o is not None)
 
     def redo(self):
-        self.data.apply_deltas(self._deltas)
+        deltas = self._deltas if self.overwrite else \
+            [(x, y, o, n) for x, y, o, n in self._deltas if o is None]
+        self.data.apply_deltas(deltas)
 
     def undo(self):
         self.data.apply_deltas([(x, y, n, o) for x, y, o, n in self._deltas])

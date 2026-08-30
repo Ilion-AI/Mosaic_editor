@@ -2,7 +2,7 @@
 """Brush, eraser, pipette and line tools (ТЗ 5.2)."""
 from PyQt6.QtCore import Qt
 
-from .. import config
+from ... import config
 from .base_tool import BaseTool, bresenham_line
 from ..commands.cell_commands import CellsChangeCommand, FillCommand
 
@@ -133,7 +133,7 @@ class LineTool(BaseTool):
         self.ctx.scene.set_tool_preview(None)
         if deltas:
             self.ctx.execute_command(CellsChangeCommand(
-                self.ctx.project.data, deltas, self.name), reexecute=False)
+                self.ctx.project.data, deltas, self.name))
 
 
 class FillTool(BaseTool):
@@ -154,5 +154,4 @@ class FillTool(BaseTool):
             if old != color:
                 deltas.append((x, y, old, color))
         if deltas:
-            self.ctx.execute_command(FillCommand(data, deltas),
-                                     reexecute=False)
+            self.ctx.execute_command(FillCommand(data, deltas))

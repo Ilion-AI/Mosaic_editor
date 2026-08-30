@@ -2,7 +2,7 @@
 """Rectangle selection and move tools (ТЗ 5.3, 4.8)."""
 from PyQt6.QtCore import QRect, Qt
 
-from .. import config
+from ... import config
 from ..commands.cell_commands import CellsChangeCommand
 from .base_tool import BaseTool
 

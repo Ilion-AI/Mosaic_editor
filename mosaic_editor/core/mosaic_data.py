@@ -69,6 +69,8 @@ class MosaicData(QObject):
     def _raw_set(self, x, y, color):
         """Set a cell without emitting signals.  Returns old color."""
         key = (int(x), int(y))
+        if not self.in_bounds(*key):
+            return None
         old = self._cells.get(key)
         if color is None:
             if old is not None:
@@ -77,7 +79,7 @@ class MosaicData(QObject):
                 if not self._by_color[old]:
                     del self._by_color[old]
         else:
-            color = tuple(int(c) & 255 for c in color)
+            color = tuple(max(0, min(255, int(c))) for c in color)
             if old == color:
                 return old
             if old is not None:

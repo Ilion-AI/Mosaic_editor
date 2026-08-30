@@ -138,7 +138,7 @@ class ProjectPalette:
 
     def add(self, rgb, name="", thread_code=""):
         """Add a color; returns the PaletteColor or None when full."""
-        rgb = tuple(int(v) & 255 for v in rgb)
+        rgb = tuple(max(0, min(255, int(v))) for v in rgb)
         existing = self.get(rgb)
         if existing is not None:
             return existing
@@ -182,7 +182,7 @@ def resolve_paint_color(rgb, palette, mode):
             t = load_library(libname).find(_exact_code(rgb, libname))
             if t:
                 return t.rgb, t.code
-    return tuple(int(v) & 255 for v in rgb), ""
+    return tuple(max(0, min(255, int(v))) for v in rgb), ""
 
 
 def _exact_code(rgb, libname):  # pragma: no cover - helper, rarely used

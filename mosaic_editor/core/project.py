@@ -32,6 +32,7 @@ class GridSettings:
 
     def __init__(self):
         self.visible = config.GRID_VISIBLE_DEFAULT
+        self.show_symbols = config.GRID_SYMBOLS_DEFAULT
         self.color = config.GRID_COLOR_DEFAULT
         self.thickness = config.GRID_THICKNESS_DEFAULT
         self.opacity = config.GRID_OPACITY_DEFAULT
@@ -169,6 +170,7 @@ class Project(QObject):
 
         self.current_color = (0, 0, 0)
         self.active_tool = config.TOOL_BRUSH
+        self.reference_visible = True
 
         self.file_path = None
         self._modified = False
@@ -204,7 +206,7 @@ class Project(QObject):
     # Colors / palette
     # ------------------------------------------------------------------
     def set_current_color(self, rgb):
-        rgb = tuple(int(v) & 255 for v in rgb)
+        rgb = tuple(max(0, min(255, int(v))) for v in rgb)
         if rgb != self.current_color:
             self.current_color = rgb
             self.color_changed.emit(rgb)
@@ -231,7 +233,7 @@ class Project(QObject):
                     config.PALETTE_MODE_GAMMA):
             thread = load_library(mode).nearest(rgb)
             return thread.rgb, thread.code
-        return tuple(int(v) & 255 for v in rgb), ""
+        return tuple(max(0, min(255, int(v))) for v in rgb), ""
 
     # ------------------------------------------------------------------
     # Commands
@@ -280,6 +282,8 @@ class Project(QObject):
             "current_color_g": self.current_color[1],
             "current_color_b": self.current_color[2],
             "active_tool": self.active_tool,
+            "grid_symbols": int(getattr(self.grid, "show_symbols", False)),
+            "reference_visible": int(self.reference_visible),
         }
 
     def _snapshot(self):
@@ -332,6 +336,10 @@ class Project(QObject):
         except (TypeError, ValueError):
             self.current_color = (0, 0, 0)
         self.active_tool = meta.get("active_tool", config.TOOL_BRUSH)
+        self.grid.show_symbols = bool(
+            int(meta.get("grid_symbols", 0) or 0))
+        self.reference_visible = bool(
+            int(meta.get("reference_visible", 1) or 0))
 
         self.file_path = path
         self.history.clear()

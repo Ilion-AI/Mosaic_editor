@@ -64,7 +64,7 @@ class Pattern:
     def _transformed(self, w, h, fn):
         cells = {}
         for color, pts in self.cells.items():
-            cells[color] = [fn(dx, dy) for (dx, dy) in pts]
+            cells[color] = [list(fn(dx, dy)) for (dx, dy) in pts]
         return Pattern(self.name, cells, self.category, w, h,
                        self.created_at, _now_iso())
 
@@ -93,7 +93,7 @@ class Pattern:
             "width": self.width,
             "height": self.height,
             "cell_count": self.cell_count,
-            "cells": {"%d,%d,%d" % color: pts
+            "cells": {"%d,%d,%d" % tuple(color): pts
                       for color, pts in self.cells.items()},
             "created_at": self.created_at,
             "modified_at": self.modified_at,
@@ -176,6 +176,7 @@ class PatternLibraryManager:
         self.save()
 
     def save(self):
+        os.makedirs(self.root, exist_ok=True)
         with open(self._index_path(), "w", encoding="utf-8") as f:
             json.dump(self.index, f, ensure_ascii=False, indent=1)
 
@@ -189,12 +190,23 @@ class PatternLibraryManager:
                 return c
         return None
 
+    @staticmethod
+    def _slugify(name):
+        """Readable folder name from a category name."""
+        ok = [c if (c.isalnum() or c in "-_ ") else "_" for c in name]
+        slug = "".join(ok).strip().replace(" ", "_")[:40]
+        return slug or "cat"
+
     def create_category(self, name):
-        if self.category_by_name(name):
-            return self.category_by_name(name)
-        folder = "cat_%04d" % len(self.index["categories"])
+        existing = self.category_by_name(name)
+        if existing:
+            return existing
+        base = self._slugify(name)
+        folder = base
+        n = 1
         while os.path.exists(os.path.join(self.root, folder)):
-            folder += "_x"
+            n += 1
+            folder = "%s_%d" % (base, n)
         os.makedirs(os.path.join(self.root, folder), exist_ok=True)
         cat = {"name": name, "folder": folder, "patterns": []}
         self.index["categories"].append(cat)
@@ -222,12 +234,19 @@ class PatternLibraryManager:
         cat = self.category_by_name(category_name)
         if cat is None:
             cat = self.create_category(category_name)
+        taken = {p["name"] for p in cat["patterns"]}
         if not pattern.name:
+            # default names: Pattern_001, Pattern_002... (ТЗ 5.6.4)
             n = 1
-            taken = {p["name"] for p in cat["patterns"]}
             while default_name_template.format(n=n) in taken:
                 n += 1
             pattern.name = default_name_template.format(n=n)
+        elif pattern.name in taken:
+            # make duplicates unique
+            n = 2
+            while "%s_%d" % (pattern.name, n) in taken:
+                n += 1
+            pattern.name = "%s_%d" % (pattern.name, n)
         pid = "pat_%04d" % self.index.get("next_id", 1)
         self.index["next_id"] = self.index.get("next_id", 1) + 1
         base = pid

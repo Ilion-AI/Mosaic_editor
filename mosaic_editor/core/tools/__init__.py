@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 """Drawing tools package (Strategy pattern, ТЗ 7.2)."""
+from ... import config
 from .base_tool import BaseTool, bresenham_line
 from .draw_tools import BrushTool, EraserTool, FillTool, LineTool, PipetteTool
 from .select_tools import MoveTool, SelectTool

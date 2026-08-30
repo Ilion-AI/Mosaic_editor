@@ -39,8 +39,8 @@ def _fmt_size(num_bytes):
 def export_resolution(project, opt):
     """(width, height) of the exported image in pixels (ТЗ 5.11.3)."""
     margins = _margins(project, opt)
-    w = project.width * opt.cell_px + margins[0] + margins[2]
-    h = project.height * opt.cell_px + margins[1] + margins[3]
+    w = project.data.width * opt.cell_px + margins[0] + margins[2]
+    h = project.data.height * opt.cell_px + margins[1] + margins[3]
     return w, h
 
 
@@ -106,8 +106,8 @@ def render(project, opt):
     if opt.reference and project.reference is not None:
         ref = project.reference.qimage()
         if ref is not None and not ref.isNull():
-            rect = project.reference.target_rect(project.width,
-                                                 project.height)
+            rect = project.reference.target_rect(project.data.width,
+                                                 project.data.height)
             target = QRect(ox + rect.x() * cell, oy + rect.y() * cell,
                            rect.width() * cell, rect.height() * cell)
             painter.setOpacity(project.reference.opacity)
@@ -126,24 +126,24 @@ def render(project, opt):
         pen = QPen(QColor(project.grid.color))
         pen.setWidthF(project.grid.thickness)
         painter.setPen(pen)
-        for x in range(project.width + 1):
+        for x in range(project.data.width + 1):
             painter.drawLine(ox + x * cell, oy, ox + x * cell,
-                             oy + project.height * cell)
-        for y in range(project.height + 1):
+                             oy + project.data.height * cell)
+        for y in range(project.data.height + 1):
             painter.drawLine(ox, oy + y * cell,
-                             ox + project.width * cell, oy + y * cell)
+                             ox + project.data.width * cell, oy + y * cell)
     # 4) bold lines
     if opt.bold and project.grid.bold_every_n > 0 and cell >= 2:
         pen = QPen(QColor(project.grid.color))
         pen.setWidthF(project.grid.bold_thickness)
         painter.setPen(pen)
         n = project.grid.bold_every_n
-        for x in range(0, project.width + 1, n):
+        for x in range(0, project.data.width + 1, n):
             painter.drawLine(ox + x * cell, oy, ox + x * cell,
-                             oy + project.height * cell)
-        for y in range(0, project.height + 1, n):
+                             oy + project.data.height * cell)
+        for y in range(0, project.data.height + 1, n):
             painter.drawLine(ox, oy + y * cell,
-                             ox + project.width * cell, oy + y * cell)
+                             ox + project.data.width * cell, oy + y * cell)
 
     # 5) numbering (ТЗ 5.5.1)
     if opt.numbers and cell >= 6:
@@ -151,10 +151,10 @@ def render(project, opt):
         font = QFont("Arial")
         font.setPixelSize(max(6, int(cell * 0.8)))
         painter.setFont(font)
-        for x in range(project.width):
+        for x in range(project.data.width):
             painter.drawText(QRect(ox + x * cell, 0, cell, top - 2),
                              Qt.AlignmentFlag.AlignCenter, str(x))
-        for y in range(project.height):
+        for y in range(project.data.height):
             painter.drawText(QRect(0, oy + y * cell, left - 2, cell),
                              Qt.AlignmentFlag.AlignRight
                              | Qt.AlignmentFlag.AlignVCenter, str(y))
@@ -166,7 +166,7 @@ def render(project, opt):
         font = QFont("Arial")
         font.setPixelSize(max(6, int(cell * 0.6)))
         painter.setFont(font)
-        for (x, y), color in project.data.all_cells():
+        for x, y, color in project.data.all_cells():
             sym = symbol_map.get(color, "?")
             painter.drawText(QRect(ox + x * cell, oy + y * cell, cell, cell),
                              Qt.AlignmentFlag.AlignCenter, sym)
@@ -193,8 +193,8 @@ def _cells_array(project, opt, ox, oy, W, H):
     arr = np.full((H, W, 3), 255, dtype=np.uint8)
     for color in used:
         r, g, b = color
-        mask = np.zeros((project.height, project.width), dtype=bool)
-        coords = np.fromiter((y * project.width + x
+        mask = np.zeros((project.data.height, project.data.width), dtype=bool)
+        coords = np.fromiter((y * project.data.width + x
                               for (x, y) in project.data.color_cells(color)),
                              dtype=np.int64)
         if coords.size == 0:
