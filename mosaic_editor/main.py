@@ -17,6 +17,8 @@ from .i18n import set_language
 
 
 def main():
+    from .crash_guard import install as install_crash_guard
+    install_crash_guard()
     os.makedirs(config.autosave_dir(), exist_ok=True)
     QApplication.setApplicationName(config.APP_ID)
     QApplication.setApplicationDisplayName(config.APP_NAME)

@@ -153,7 +153,13 @@ class PatternLibraryManager:
         self.root = root or config.default_patterns_dir()
         self.index = {"version": PATTERN_VERSION, "categories": [],
                       "next_id": 1}
-        os.makedirs(self.root, exist_ok=True)
+        try:
+            os.makedirs(self.root, exist_ok=True)
+        except OSError:
+            # e.g. exe launched from a read-only location (Program Files):
+            # keep the library in the per-user application data folder
+            self.root = os.path.join(config.appdata_dir(), "patterns")
+            os.makedirs(self.root, exist_ok=True)
         self.load()
 
     # -- paths ----------------------------------------------------------

@@ -51,6 +51,7 @@ class AutoSaveManager(QObject):
         self._busy = False
         self._pending = False
         self._session_path = None   # single autosave file per session
+        self._shutting_down = False
         self._configure()
 
     # ------------------------------------------------------------------
@@ -63,6 +64,16 @@ class AutoSaveManager(QObject):
     def reconfigure(self):
         self._action_count = 0
         self._configure()
+
+    def shutdown(self):
+        """Stop autosaving and wait for a running save (prevents the
+        'QThread destroyed while running' abort at exit, ТЗ 8.2)."""
+        self._shutting_down = True
+        self._timer.stop()
+        thread = getattr(self, "_thread", None)
+        if thread is not None and thread.isRunning():
+            thread.quit()
+            thread.wait(5000)
 
     # ------------------------------------------------------------------
     def on_action(self):
@@ -87,7 +98,7 @@ class AutoSaveManager(QObject):
         if self._busy:
             self._pending = True
             return
-        if not self.project.autosave_enabled:
+        if not self.project.autosave_enabled or self._shutting_down:
             return
         self._busy = True
         snapshot = self.project._snapshot()

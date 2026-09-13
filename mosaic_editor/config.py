@@ -113,6 +113,10 @@ def is_frozen() -> bool:
 
 def app_dir() -> str:
     """Directory of the executable (frozen) or of the repository root (dev)."""
+    # qa isolation: redirect ALL writable locations into the scenario workdir
+    override = os.environ.get("MOSAIC_APP_DIR")
+    if override:
+        return override
     if is_frozen():
         return os.path.dirname(os.path.abspath(sys.executable))
     # dev: <repo>/mosaic_editor/config.py -> <repo>
@@ -124,6 +128,11 @@ def bundle_dir() -> str:
     if is_frozen():
         meipass = getattr(sys, "_MEIPASS", None)
         if meipass:
+            # The spec bundles resources under <_MEIPASS>/mosaic_editor to
+            # mirror the dev tree layout (mosaic_editor/resources/...).
+            p = os.path.join(meipass, "mosaic_editor")
+            if os.path.isdir(p):
+                return p
             return meipass
     return os.path.dirname(os.path.abspath(__file__))
 
@@ -157,6 +166,10 @@ def app_icon_path() -> str:
 
 def appdata_dir() -> str:
     """Writable per-user application data directory."""
+    # qa isolation override (harness points this at the scenario workdir)
+    override = os.environ.get("MOSAIC_APPDATA")
+    if override:
+        return override
     if os.name == "nt":
         base = os.environ.get("APPDATA", os.path.expanduser("~"))
     else:
