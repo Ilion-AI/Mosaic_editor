@@ -1,0 +1,3775 @@
+[
+ {
+  "code": "Gamma-0415",
+  "name": "White (≈DMC-blanc)",
+  "r": 252,
+  "g": 250,
+  "b": 244
+ },
+ {
+  "code": "Gamma-0001",
+  "name": "Ecru (≈DMC-Ecru)",
+  "r": 240,
+  "g": 234,
+  "b": 218
+ },
+ {
+  "code": "Gamma-3235",
+  "name": "Dusty Rose Ult Vy Dk (≈DMC-150)",
+  "r": 171,
+  "g": 2,
+  "b": 73
+ },
+ {
+  "code": "Gamma-3236",
+  "name": "Dusty Rose Vry Lt (≈DMC-151)",
+  "r": 240,
+  "g": 206,
+  "b": 212
+ },
+ {
+  "code": "Gamma-3013",
+  "name": "Shell Pink Med Light (≈DMC-152)",
+  "r": 226,
+  "g": 160,
+  "b": 153
+ },
+ {
+  "code": "Gamma-3251",
+  "name": "Violet Very Light (≈DMC-153)",
+  "r": 230,
+  "g": 204,
+  "b": 217
+ },
+ {
+  "code": "Gamma-0909",
+  "name": "Grape Very Dark (≈DMC-154)",
+  "r": 87,
+  "g": 36,
+  "b": 51
+ },
+ {
+  "code": "Gamma-3237",
+  "name": "Grape Very Dark (≈DMC-154)",
+  "r": 87,
+  "g": 36,
+  "b": 51
+ },
+ {
+  "code": "Gamma-3238",
+  "name": "Blue Violet Med Dark (≈DMC-155)",
+  "r": 152,
+  "g": 145,
+  "b": 182
+ },
+ {
+  "code": "Gamma-3048",
+  "name": "Blue Violet Med Lt (≈DMC-156)",
+  "r": 163,
+  "g": 174,
+  "b": 209
+ },
+ {
+  "code": "Gamma-3239",
+  "name": "Cornflower Blue Vy Lt (≈DMC-157)",
+  "r": 187,
+  "g": 195,
+  "b": 217
+ },
+ {
+  "code": "Gamma-3240",
+  "name": "Cornflower Blu M V D (≈DMC-158)",
+  "r": 76,
+  "g": 82,
+  "b": 110
+ },
+ {
+  "code": "Gamma-3049",
+  "name": "Blue Gray Light (≈DMC-159)",
+  "r": 199,
+  "g": 202,
+  "b": 215
+ },
+ {
+  "code": "Gamma-3241",
+  "name": "Blue Gray Light (≈DMC-159)",
+  "r": 199,
+  "g": 202,
+  "b": 215
+ },
+ {
+  "code": "Gamma-3050",
+  "name": "Blue Gray Medium (≈DMC-160)",
+  "r": 153,
+  "g": 159,
+  "b": 183
+ },
+ {
+  "code": "Gamma-3242",
+  "name": "Blue Gray (≈DMC-161)",
+  "r": 120,
+  "g": 128,
+  "b": 164
+ },
+ {
+  "code": "Gamma-3243",
+  "name": "Blue Ultra Very Light (≈DMC-162)",
+  "r": 219,
+  "g": 236,
+  "b": 245
+ },
+ {
+  "code": "Gamma-0956",
+  "name": "Celadon Green Md (≈DMC-163)",
+  "r": 77,
+  "g": 131,
+  "b": 97
+ },
+ {
+  "code": "Gamma-3063",
+  "name": "Celadon Green Md (≈DMC-163)",
+  "r": 77,
+  "g": 131,
+  "b": 97
+ },
+ {
+  "code": "Gamma-3252",
+  "name": "Forest Green Lt (≈DMC-164)",
+  "r": 200,
+  "g": 216,
+  "b": 184
+ },
+ {
+  "code": "Gamma-3244",
+  "name": "Moss Green Vy Lt (≈DMC-165)",
+  "r": 239,
+  "g": 244,
+  "b": 164
+ },
+ {
+  "code": "Gamma-0818",
+  "name": "Moss Green Md Lt (≈DMC-166)",
+  "r": 192,
+  "g": 200,
+  "b": 64
+ },
+ {
+  "code": "Gamma-3245",
+  "name": "Moss Green Md Lt (≈DMC-166)",
+  "r": 192,
+  "g": 200,
+  "b": 64
+ },
+ {
+  "code": "Gamma-3253",
+  "name": "Yellow Beige V Dk (≈DMC-167)",
+  "r": 167,
+  "g": 124,
+  "b": 73
+ },
+ {
+  "code": "Gamma-3045",
+  "name": "Pewter Very Light (≈DMC-168)",
+  "r": 209,
+  "g": 209,
+  "b": 209
+ },
+ {
+  "code": "Gamma-3046",
+  "name": "Pewter Light (≈DMC-169)",
+  "r": 132,
+  "g": 132,
+  "b": 132
+ },
+ {
+  "code": "Gamma-0111",
+  "name": "Lavender Very Dark (≈DMC-208)",
+  "r": 131,
+  "g": 91,
+  "b": 139
+ },
+ {
+  "code": "Gamma-3107",
+  "name": "Lavender Dark (≈DMC-209)",
+  "r": 163,
+  "g": 123,
+  "b": 167
+ },
+ {
+  "code": "Gamma-0076",
+  "name": "Lavender Medium (≈DMC-210)",
+  "r": 195,
+  "g": 159,
+  "b": 195
+ },
+ {
+  "code": "Gamma-1095",
+  "name": "Lavender Light (≈DMC-211)",
+  "r": 227,
+  "g": 203,
+  "b": 227
+ },
+ {
+  "code": "Gamma-0865",
+  "name": "Shell Pink Vy Dk (≈DMC-221)",
+  "r": 136,
+  "g": 62,
+  "b": 67
+ },
+ {
+  "code": "Gamma-3097",
+  "name": "Shell Pink Vy Dk (≈DMC-221)",
+  "r": 136,
+  "g": 62,
+  "b": 67
+ },
+ {
+  "code": "Gamma-3014",
+  "name": "Shell Pink Light (≈DMC-223)",
+  "r": 204,
+  "g": 132,
+  "b": 124
+ },
+ {
+  "code": "Gamma-0875",
+  "name": "Shell Pink Very Light (≈DMC-224)",
+  "r": 235,
+  "g": 183,
+  "b": 175
+ },
+ {
+  "code": "Gamma-3095",
+  "name": "Shell Pink Very Light (≈DMC-224)",
+  "r": 235,
+  "g": 183,
+  "b": 175
+ },
+ {
+  "code": "Gamma-0765",
+  "name": "Shell Pink Ult Vy Lt (≈DMC-225)",
+  "r": 255,
+  "g": 223,
+  "b": 213
+ },
+ {
+  "code": "Gamma-0002",
+  "name": "Mahogany Vy Dk (≈DMC-300)",
+  "r": 111,
+  "g": 47,
+  "b": 0
+ },
+ {
+  "code": "Gamma-0219",
+  "name": "Mahogany Vy Dk (≈DMC-300)",
+  "r": 111,
+  "g": 47,
+  "b": 0
+ },
+ {
+  "code": "Gamma-0930",
+  "name": "Mahogany Vy Dk (≈DMC-300)",
+  "r": 111,
+  "g": 47,
+  "b": 0
+ },
+ {
+  "code": "Gamma-3022",
+  "name": "Mahogany Med (≈DMC-301)",
+  "r": 179,
+  "g": 95,
+  "b": 43
+ },
+ {
+  "code": "Gamma-4055",
+  "name": "Red Medium (≈DMC-304)",
+  "r": 183,
+  "g": 31,
+  "b": 51
+ },
+ {
+  "code": "Gamma-3192",
+  "name": "Lemon (≈DMC-307)",
+  "r": 253,
+  "g": 237,
+  "b": 84
+ },
+ {
+  "code": "Gamma-3090",
+  "name": "Rose Dark (≈DMC-309)",
+  "r": 86,
+  "g": 74,
+  "b": 74
+ },
+ {
+  "code": "Gamma-0420",
+  "name": "Black (≈DMC-310)",
+  "r": 0,
+  "g": 0,
+  "b": 0
+ },
+ {
+  "code": "Gamma-3119",
+  "name": "Wedgewood Ult VyDk (≈DMC-311)",
+  "r": 28,
+  "g": 80,
+  "b": 102
+ },
+ {
+  "code": "Gamma-3118",
+  "name": "Baby Blue Very Dark (≈DMC-312)",
+  "r": 53,
+  "g": 102,
+  "b": 139
+ },
+ {
+  "code": "Gamma-3099",
+  "name": "Antique Mauve Md Dk (≈DMC-315)",
+  "r": 129,
+  "g": 73,
+  "b": 82
+ },
+ {
+  "code": "Gamma-3098",
+  "name": "Antique Mauve Med (≈DMC-316)",
+  "r": 183,
+  "g": 115,
+  "b": 127
+ },
+ {
+  "code": "Gamma-3232",
+  "name": "Pewter Gray (≈DMC-317)",
+  "r": 108,
+  "g": 108,
+  "b": 108
+ },
+ {
+  "code": "Gamma-3258",
+  "name": "Pewter Gray (≈DMC-317)",
+  "r": 108,
+  "g": 108,
+  "b": 108
+ },
+ {
+  "code": "Gamma-0004",
+  "name": "Steel Gray Lt (≈DMC-318)",
+  "r": 171,
+  "g": 171,
+  "b": 171
+ },
+ {
+  "code": "Gamma-3256",
+  "name": "Steel Gray Lt (≈DMC-318)",
+  "r": 171,
+  "g": 171,
+  "b": 171
+ },
+ {
+  "code": "Gamma-0719",
+  "name": "Pistachio Grn Vy Dk (≈DMC-319)",
+  "r": 32,
+  "g": 95,
+  "b": 46
+ },
+ {
+  "code": "Gamma-3151",
+  "name": "Pistachio Green Med (≈DMC-320)",
+  "r": 105,
+  "g": 136,
+  "b": 90
+ },
+ {
+  "code": "Gamma-0120",
+  "name": "Red (≈DMC-321)",
+  "r": 199,
+  "g": 43,
+  "b": 59
+ },
+ {
+  "code": "Gamma-3052",
+  "name": "Baby Blue Dark (≈DMC-322)",
+  "r": 90,
+  "g": 143,
+  "b": 184
+ },
+ {
+  "code": "Gamma-0064",
+  "name": "Rose Very Dark (≈DMC-326)",
+  "r": 179,
+  "g": 59,
+  "b": 75
+ },
+ {
+  "code": "Gamma-3108",
+  "name": "Violet Dark (≈DMC-327)",
+  "r": 99,
+  "g": 54,
+  "b": 102
+ },
+ {
+  "code": "Gamma-0079",
+  "name": "Blue Violet Very Dark (≈DMC-333)",
+  "r": 92,
+  "g": 84,
+  "b": 120
+ },
+ {
+  "code": "Gamma-0757",
+  "name": "Baby Blue Medium (≈DMC-334)",
+  "r": 115,
+  "g": 159,
+  "b": 193
+ },
+ {
+  "code": "Gamma-3089",
+  "name": "Rose (≈DMC-335)",
+  "r": 238,
+  "g": 84,
+  "b": 110
+ },
+ {
+  "code": "Gamma-0026",
+  "name": "Navy Blue (≈DMC-336)",
+  "r": 37,
+  "g": 59,
+  "b": 115
+ },
+ {
+  "code": "Gamma-0078",
+  "name": "Blue Violet Medium (≈DMC-340)",
+  "r": 173,
+  "g": 167,
+  "b": 199
+ },
+ {
+  "code": "Gamma-3047",
+  "name": "Blue Violet Light (≈DMC-341)",
+  "r": 183,
+  "g": 191,
+  "b": 221
+ },
+ {
+  "code": "Gamma-0062",
+  "name": "Salmon Very Dark (≈DMC-347)",
+  "r": 191,
+  "g": 45,
+  "b": 45
+ },
+ {
+  "code": "Gamma-0708",
+  "name": "Coral Dark (≈DMC-349)",
+  "r": 210,
+  "g": 16,
+  "b": 53
+ },
+ {
+  "code": "Gamma-0707",
+  "name": "Coral Medium (≈DMC-350)",
+  "r": 224,
+  "g": 72,
+  "b": 72
+ },
+ {
+  "code": "Gamma-0705",
+  "name": "Coral (≈DMC-351)",
+  "r": 233,
+  "g": 106,
+  "b": 103
+ },
+ {
+  "code": "Gamma-0314",
+  "name": "Coral (≈DMC-351)",
+  "r": 233,
+  "g": 106,
+  "b": 103
+ },
+ {
+  "code": "Gamma-3073",
+  "name": "Coral Light (≈DMC-352)",
+  "r": 253,
+  "g": 156,
+  "b": 151
+ },
+ {
+  "code": "Gamma-0703",
+  "name": "Peach (≈DMC-353)",
+  "r": 254,
+  "g": 215,
+  "b": 204
+ },
+ {
+  "code": "Gamma-3211",
+  "name": "Terra Cotta Dark (≈DMC-355)",
+  "r": 152,
+  "g": 68,
+  "b": 54
+ },
+ {
+  "code": "Gamma-0768",
+  "name": "Terra Cotta Med (≈DMC-356)",
+  "r": 197,
+  "g": 106,
+  "b": 91
+ },
+ {
+  "code": "Gamma-0089",
+  "name": "Pistachio Green Dk (≈DMC-367)",
+  "r": 97,
+  "g": 122,
+  "b": 82
+ },
+ {
+  "code": "Gamma-0716",
+  "name": "Pistachio Green Lt (≈DMC-368)",
+  "r": 166,
+  "g": 194,
+  "b": 152
+ },
+ {
+  "code": "Gamma-0715",
+  "name": "Pistachio Green Vy Lt (≈DMC-369)",
+  "r": 215,
+  "g": 237,
+  "b": 204
+ },
+ {
+  "code": "Gamma-3068",
+  "name": "Mustard Medium (≈DMC-370)",
+  "r": 184,
+  "g": 157,
+  "b": 100
+ },
+ {
+  "code": "Gamma-3175",
+  "name": "Mustard (≈DMC-371)",
+  "r": 191,
+  "g": 166,
+  "b": 113
+ },
+ {
+  "code": "Gamma-0092",
+  "name": "Mustard Lt (≈DMC-372)",
+  "r": 204,
+  "g": 183,
+  "b": 132
+ },
+ {
+  "code": "Gamma-3023",
+  "name": "Mahogany Dark (≈DMC-400)",
+  "r": 143,
+  "g": 67,
+  "b": 15
+ },
+ {
+  "code": "Gamma-3207",
+  "name": "Mahogany Vy Lt (≈DMC-402)",
+  "r": 247,
+  "g": 167,
+  "b": 119
+ },
+ {
+  "code": "Gamma-3031",
+  "name": "Desert Sand Med (≈DMC-407)",
+  "r": 187,
+  "g": 129,
+  "b": 97
+ },
+ {
+  "code": "Gamma-3233",
+  "name": "Pewter Gray Dark (≈DMC-413)",
+  "r": 86,
+  "g": 86,
+  "b": 86
+ },
+ {
+  "code": "Gamma-3259",
+  "name": "Pewter Gray Dark (≈DMC-413)",
+  "r": 86,
+  "g": 86,
+  "b": 86
+ },
+ {
+  "code": "Gamma-0061",
+  "name": "Steel Gray Dk (≈DMC-414)",
+  "r": 140,
+  "g": 140,
+  "b": 140
+ },
+ {
+  "code": "Gamma-3257",
+  "name": "Steel Gray Dk (≈DMC-414)",
+  "r": 140,
+  "g": 140,
+  "b": 140
+ },
+ {
+  "code": "Gamma-0006",
+  "name": "Pearl Gray (≈DMC-415)",
+  "r": 211,
+  "g": 211,
+  "b": 214
+ },
+ {
+  "code": "Gamma-0966",
+  "name": "Pearl Gray (≈DMC-415)",
+  "r": 211,
+  "g": 211,
+  "b": 214
+ },
+ {
+  "code": "Gamma-3255",
+  "name": "Pearl Gray (≈DMC-415)",
+  "r": 211,
+  "g": 211,
+  "b": 214
+ },
+ {
+  "code": "Gamma-3184",
+  "name": "Hazelnut Brown Dk (≈DMC-420)",
+  "r": 160,
+  "g": 112,
+  "b": 66
+ },
+ {
+  "code": "Gamma-0217",
+  "name": "Brown Med (≈DMC-433)",
+  "r": 122,
+  "g": 69,
+  "b": 31
+ },
+ {
+  "code": "Gamma-0809",
+  "name": "Brown Med (≈DMC-433)",
+  "r": 122,
+  "g": 69,
+  "b": 31
+ },
+ {
+  "code": "Gamma-0929",
+  "name": "Brown Med (≈DMC-433)",
+  "r": 122,
+  "g": 69,
+  "b": 31
+ },
+ {
+  "code": "Gamma-0022",
+  "name": "Brown Light (≈DMC-434)",
+  "r": 152,
+  "g": 94,
+  "b": 51
+ },
+ {
+  "code": "Gamma-0007",
+  "name": "Brown Very Light (≈DMC-435)",
+  "r": 184,
+  "g": 119,
+  "b": 72
+ },
+ {
+  "code": "Gamma-3218",
+  "name": "Tan (≈DMC-436)",
+  "r": 203,
+  "g": 144,
+  "b": 81
+ },
+ {
+  "code": "Gamma-0054",
+  "name": "Tan Light (≈DMC-437)",
+  "r": 228,
+  "g": 187,
+  "b": 142
+ },
+ {
+  "code": "Gamma-0516",
+  "name": "Lemon Dark (≈DMC-444)",
+  "r": 255,
+  "g": 214,
+  "b": 0
+ },
+ {
+  "code": "Gamma-0041",
+  "name": "Lemon Light (≈DMC-445)",
+  "r": 255,
+  "g": 251,
+  "b": 139
+ },
+ {
+  "code": "Gamma-0514",
+  "name": "Lemon Light (≈DMC-445)",
+  "r": 255,
+  "g": 251,
+  "b": 139
+ },
+ {
+  "code": "Gamma-5140",
+  "name": "Lemon Light (≈DMC-445)",
+  "r": 255,
+  "g": 251,
+  "b": 139
+ },
+ {
+  "code": "Gamma-0674",
+  "name": "Shell Gray Dark (≈DMC-451)",
+  "r": 145,
+  "g": 123,
+  "b": 115
+ },
+ {
+  "code": "Gamma-0053",
+  "name": "Shell Gray Med (≈DMC-452)",
+  "r": 192,
+  "g": 179,
+  "b": 174
+ },
+ {
+  "code": "Gamma-0067",
+  "name": "Shell Gray Med (≈DMC-452)",
+  "r": 192,
+  "g": 179,
+  "b": 174
+ },
+ {
+  "code": "Gamma-0672",
+  "name": "Shell Gray Med (≈DMC-452)",
+  "r": 192,
+  "g": 179,
+  "b": 174
+ },
+ {
+  "code": "Gamma-0670",
+  "name": "Shell Gray Light (≈DMC-453)",
+  "r": 215,
+  "g": 206,
+  "b": 203
+ },
+ {
+  "code": "Gamma-0090",
+  "name": "Avocado Green (≈DMC-469)",
+  "r": 114,
+  "g": 132,
+  "b": 60
+ },
+ {
+  "code": "Gamma-3161",
+  "name": "Avocado Grn Lt (≈DMC-470)",
+  "r": 148,
+  "g": 171,
+  "b": 79
+ },
+ {
+  "code": "Gamma-0008",
+  "name": "Avocado Grn V Lt (≈DMC-471)",
+  "r": 174,
+  "g": 191,
+  "b": 121
+ },
+ {
+  "code": "Gamma-0816",
+  "name": "Avocado Grn U Lt (≈DMC-472)",
+  "r": 216,
+  "g": 228,
+  "b": 152
+ },
+ {
+  "code": "Gamma-0709",
+  "name": "Red Dark (≈DMC-498)",
+  "r": 167,
+  "g": 19,
+  "b": 43
+ },
+ {
+  "code": "Gamma-0960",
+  "name": "Blue Green Vy Dk (≈DMC-500)",
+  "r": 4,
+  "g": 77,
+  "b": 51
+ },
+ {
+  "code": "Gamma-0957",
+  "name": "Blue Green Dark (≈DMC-501)",
+  "r": 57,
+  "g": 111,
+  "b": 82
+ },
+ {
+  "code": "Gamma-3145",
+  "name": "Blue Green (≈DMC-502)",
+  "r": 91,
+  "g": 144,
+  "b": 113
+ },
+ {
+  "code": "Gamma-0954",
+  "name": "Blue Green Med (≈DMC-503)",
+  "r": 123,
+  "g": 172,
+  "b": 148
+ },
+ {
+  "code": "Gamma-0953",
+  "name": "Blue Green Vy Lt (≈DMC-504)",
+  "r": 196,
+  "g": 222,
+  "b": 204
+ },
+ {
+  "code": "Gamma-3246",
+  "name": "Jade Green (≈DMC-505)",
+  "r": 51,
+  "g": 131,
+  "b": 98
+ },
+ {
+  "code": "Gamma-0513",
+  "name": "Wedgewood Dark (≈DMC-517)",
+  "r": 59,
+  "g": 118,
+  "b": 143
+ },
+ {
+  "code": "Gamma-3055",
+  "name": "Wedgewood Light (≈DMC-518)",
+  "r": 79,
+  "g": 147,
+  "b": 167
+ },
+ {
+  "code": "Gamma-3054",
+  "name": "Sky Blue (≈DMC-519)",
+  "r": 126,
+  "g": 177,
+  "b": 200
+ },
+ {
+  "code": "Gamma-3167",
+  "name": "Fern Green Dark (≈DMC-520)",
+  "r": 102,
+  "g": 109,
+  "b": 79
+ },
+ {
+  "code": "Gamma-3065",
+  "name": "Fern Green (≈DMC-522)",
+  "r": 150,
+  "g": 158,
+  "b": 126
+ },
+ {
+  "code": "Gamma-3166",
+  "name": "Fern Green Lt (≈DMC-523)",
+  "r": 171,
+  "g": 177,
+  "b": 151
+ },
+ {
+  "code": "Gamma-3165",
+  "name": "Fern Green Vy Lt (≈DMC-524)",
+  "r": 196,
+  "g": 205,
+  "b": 172
+ },
+ {
+  "code": "Gamma-3230",
+  "name": "Ash Gray Vy Lt (≈DMC-535)",
+  "r": 99,
+  "g": 100,
+  "b": 88
+ },
+ {
+  "code": "Gamma-3033",
+  "name": "Beige Brown Ult Vy Lt (≈DMC-543)",
+  "r": 242,
+  "g": 227,
+  "b": 206
+ },
+ {
+  "code": "Gamma-0075",
+  "name": "Violet Very Dark (≈DMC-550)",
+  "r": 92,
+  "g": 24,
+  "b": 78
+ },
+ {
+  "code": "Gamma-0077",
+  "name": "Violet  Medium (≈DMC-552)",
+  "r": 128,
+  "g": 58,
+  "b": 107
+ },
+ {
+  "code": "Gamma-0074",
+  "name": "Violet (≈DMC-553)",
+  "r": 163,
+  "g": 99,
+  "b": 139
+ },
+ {
+  "code": "Gamma-0727",
+  "name": "Violet Light (≈DMC-554)",
+  "r": 219,
+  "g": 179,
+  "b": 203
+ },
+ {
+  "code": "Gamma-0958",
+  "name": "Celadon Green VD (≈DMC-561)",
+  "r": 44,
+  "g": 106,
+  "b": 69
+ },
+ {
+  "code": "Gamma-3142",
+  "name": "Celadon Green VD (≈DMC-561)",
+  "r": 44,
+  "g": 106,
+  "b": 69
+ },
+ {
+  "code": "Gamma-3141",
+  "name": "Jade Medium (≈DMC-562)",
+  "r": 83,
+  "g": 151,
+  "b": 106
+ },
+ {
+  "code": "Gamma-3140",
+  "name": "Jade Light (≈DMC-563)",
+  "r": 143,
+  "g": 192,
+  "b": 152
+ },
+ {
+  "code": "Gamma-4105",
+  "name": "Jade Very Light (≈DMC-564)",
+  "r": 167,
+  "g": 205,
+  "b": 175
+ },
+ {
+  "code": "Gamma-3170",
+  "name": "Moss Green Dk (≈DMC-580)",
+  "r": 136,
+  "g": 141,
+  "b": 51
+ },
+ {
+  "code": "Gamma-0820",
+  "name": "Moss Green Dk (≈DMC-580)",
+  "r": 136,
+  "g": 141,
+  "b": 51
+ },
+ {
+  "code": "Gamma-3169",
+  "name": "Moss Green (≈DMC-581)",
+  "r": 167,
+  "g": 174,
+  "b": 56
+ },
+ {
+  "code": "Gamma-3056",
+  "name": "Turquoise (≈DMC-597)",
+  "r": 91,
+  "g": 163,
+  "b": 179
+ },
+ {
+  "code": "Gamma-3130",
+  "name": "Turquoise Light (≈DMC-598)",
+  "r": 144,
+  "g": 195,
+  "b": 204
+ },
+ {
+  "code": "Gamma-0854",
+  "name": "Turquoise Light (≈DMC-598)",
+  "r": 144,
+  "g": 195,
+  "b": 204
+ },
+ {
+  "code": "Gamma-3105",
+  "name": "Cranberry Very Dark (≈DMC-600)",
+  "r": 205,
+  "g": 47,
+  "b": 99
+ },
+ {
+  "code": "Gamma-3104",
+  "name": "Cranberry Dark (≈DMC-601)",
+  "r": 209,
+  "g": 40,
+  "b": 106
+ },
+ {
+  "code": "Gamma-0071",
+  "name": "Cranberry Medium (≈DMC-602)",
+  "r": 226,
+  "g": 72,
+  "b": 116
+ },
+ {
+  "code": "Gamma-0404",
+  "name": "Cranberry Medium (≈DMC-602)",
+  "r": 226,
+  "g": 72,
+  "b": 116
+ },
+ {
+  "code": "Gamma-0204",
+  "name": "Cranberry (≈DMC-603)",
+  "r": 255,
+  "g": 164,
+  "b": 190
+ },
+ {
+  "code": "Gamma-0070",
+  "name": "Cranberry Light (≈DMC-604)",
+  "r": 255,
+  "g": 176,
+  "b": 190
+ },
+ {
+  "code": "Gamma-0202",
+  "name": "Cranberry Light (≈DMC-604)",
+  "r": 255,
+  "g": 176,
+  "b": 190
+ },
+ {
+  "code": "Gamma-0114",
+  "name": "Cranberry Very Light (≈DMC-605)",
+  "r": 255,
+  "g": 192,
+  "b": 205
+ },
+ {
+  "code": "Gamma-0011",
+  "name": "Orange?Red Bright (≈DMC-606)",
+  "r": 250,
+  "g": 50,
+  "b": 3
+ },
+ {
+  "code": "Gamma-0315",
+  "name": "Burnt Orange Bright (≈DMC-608)",
+  "r": 253,
+  "g": 93,
+  "b": 53
+ },
+ {
+  "code": "Gamma-3181",
+  "name": "Drab Brown Dk (≈DMC-610)",
+  "r": 121,
+  "g": 96,
+  "b": 71
+ },
+ {
+  "code": "Gamma-0917",
+  "name": "Drab Brown (≈DMC-611)",
+  "r": 150,
+  "g": 118,
+  "b": 86
+ },
+ {
+  "code": "Gamma-3180",
+  "name": "Drab Brown Lt (≈DMC-612)",
+  "r": 188,
+  "g": 154,
+  "b": 120
+ },
+ {
+  "code": "Gamma-3179",
+  "name": "Drab Brown V Lt (≈DMC-613)",
+  "r": 220,
+  "g": 196,
+  "b": 170
+ },
+ {
+  "code": "Gamma-3216",
+  "name": "Desert Sand Ult Vy Dk (≈DMC-632)",
+  "r": 135,
+  "g": 85,
+  "b": 57
+ },
+ {
+  "code": "Gamma-3037",
+  "name": "Beige Gray Vy Dk (≈DMC-640)",
+  "r": 133,
+  "g": 123,
+  "b": 97
+ },
+ {
+  "code": "Gamma-0059",
+  "name": "Beige Gray Dark (≈DMC-642)",
+  "r": 164,
+  "g": 152,
+  "b": 120
+ },
+ {
+  "code": "Gamma-3247",
+  "name": "Beige Gray Med (≈DMC-644)",
+  "r": 221,
+  "g": 216,
+  "b": 203
+ },
+ {
+  "code": "Gamma-0154",
+  "name": "Beaver Gray Vy Dk (≈DMC-645)",
+  "r": 110,
+  "g": 101,
+  "b": 92
+ },
+ {
+  "code": "Gamma-3229",
+  "name": "Beaver Gray Vy Dk (≈DMC-645)",
+  "r": 110,
+  "g": 101,
+  "b": 92
+ },
+ {
+  "code": "Gamma-0060",
+  "name": "Beaver Gray Dk (≈DMC-646)",
+  "r": 135,
+  "g": 125,
+  "b": 115
+ },
+ {
+  "code": "Gamma-0152",
+  "name": "Beaver Gray Med (≈DMC-647)",
+  "r": 176,
+  "g": 166,
+  "b": 156
+ },
+ {
+  "code": "Gamma-0150",
+  "name": "Beaver Gray Lt (≈DMC-648)",
+  "r": 188,
+  "g": 180,
+  "b": 172
+ },
+ {
+  "code": "Gamma-3044",
+  "name": "Beaver Gray Lt (≈DMC-648)",
+  "r": 188,
+  "g": 180,
+  "b": 172
+ },
+ {
+  "code": "Gamma-0012",
+  "name": "Bright Red (≈DMC-666)",
+  "r": 227,
+  "g": 29,
+  "b": 66
+ },
+ {
+  "code": "Gamma-0119",
+  "name": "Bright Red (≈DMC-666)",
+  "r": 227,
+  "g": 29,
+  "b": 66
+ },
+ {
+  "code": "Gamma-2125",
+  "name": "Old Gold Lt (≈DMC-676)",
+  "r": 229,
+  "g": 206,
+  "b": 151
+ },
+ {
+  "code": "Gamma-0096",
+  "name": "Old Gold Vy Lt (≈DMC-677)",
+  "r": 245,
+  "g": 236,
+  "b": 203
+ },
+ {
+  "code": "Gamma-3188",
+  "name": "Old Gold Dark (≈DMC-680)",
+  "r": 188,
+  "g": 141,
+  "b": 14
+ },
+ {
+  "code": "Gamma-3158",
+  "name": "Green (≈DMC-699)",
+  "r": 5,
+  "g": 101,
+  "b": 23
+ },
+ {
+  "code": "Gamma-0014",
+  "name": "Green Bright (≈DMC-700)",
+  "r": 7,
+  "g": 115,
+  "b": 27
+ },
+ {
+  "code": "Gamma-0321",
+  "name": "Green Light (≈DMC-701)",
+  "r": 63,
+  "g": 143,
+  "b": 41
+ },
+ {
+  "code": "Gamma-0210",
+  "name": "Kelly Green (≈DMC-702)",
+  "r": 71,
+  "g": 167,
+  "b": 47
+ },
+ {
+  "code": "Gamma-0319",
+  "name": "Kelly Green (≈DMC-702)",
+  "r": 71,
+  "g": 167,
+  "b": 47
+ },
+ {
+  "code": "Gamma-3157",
+  "name": "Chartreuse (≈DMC-703)",
+  "r": 123,
+  "g": 181,
+  "b": 71
+ },
+ {
+  "code": "Gamma-0209",
+  "name": "Chartreuse (≈DMC-703)",
+  "r": 123,
+  "g": 181,
+  "b": 71
+ },
+ {
+  "code": "Gamma-0207",
+  "name": "Chartreuse Bright (≈DMC-704)",
+  "r": 158,
+  "g": 207,
+  "b": 52
+ },
+ {
+  "code": "Gamma-3036",
+  "name": "Cream (≈DMC-712)",
+  "r": 255,
+  "g": 251,
+  "b": 239
+ },
+ {
+  "code": "Gamma-0073",
+  "name": "Plum (≈DMC-718)",
+  "r": 156,
+  "g": 36,
+  "b": 98
+ },
+ {
+  "code": "Gamma-0109",
+  "name": "Orange Spice Dark (≈DMC-720)",
+  "r": 229,
+  "g": 92,
+  "b": 31
+ },
+ {
+  "code": "Gamma-0108",
+  "name": "Orange Spice Med (≈DMC-721)",
+  "r": 242,
+  "g": 120,
+  "b": 66
+ },
+ {
+  "code": "Gamma-3204",
+  "name": "Orange Spice Light (≈DMC-722)",
+  "r": 247,
+  "g": 151,
+  "b": 111
+ },
+ {
+  "code": "Gamma-3194",
+  "name": "Topaz Med Lt (≈DMC-725)",
+  "r": 255,
+  "g": 200,
+  "b": 64
+ },
+ {
+  "code": "Gamma-3193",
+  "name": "Topaz Light (≈DMC-726)",
+  "r": 253,
+  "g": 215,
+  "b": 85
+ },
+ {
+  "code": "Gamma-0016",
+  "name": "Topaz Vy Lt (≈DMC-727)",
+  "r": 255,
+  "g": 241,
+  "b": 175
+ },
+ {
+  "code": "Gamma-3248",
+  "name": "Topaz (≈DMC-728)",
+  "r": 228,
+  "g": 180,
+  "b": 104
+ },
+ {
+  "code": "Gamma-3019",
+  "name": "Old Gold Medium (≈DMC-729)",
+  "r": 208,
+  "g": 165,
+  "b": 62
+ },
+ {
+  "code": "Gamma-3173",
+  "name": "Olive Green V Dk (≈DMC-730)",
+  "r": 130,
+  "g": 123,
+  "b": 48
+ },
+ {
+  "code": "Gamma-3172",
+  "name": "Olive Green Dk (≈DMC-731)",
+  "r": 147,
+  "g": 139,
+  "b": 55
+ },
+ {
+  "code": "Gamma-3171",
+  "name": "Olive Green (≈DMC-732)",
+  "r": 148,
+  "g": 140,
+  "b": 54
+ },
+ {
+  "code": "Gamma-0010",
+  "name": "Olive Green Md (≈DMC-733)",
+  "r": 188,
+  "g": 179,
+  "b": 76
+ },
+ {
+  "code": "Gamma-0017",
+  "name": "Olive Green Lt (≈DMC-734)",
+  "r": 199,
+  "g": 192,
+  "b": 119
+ },
+ {
+  "code": "Gamma-0653",
+  "name": "Olive Green Lt (≈DMC-734)",
+  "r": 199,
+  "g": 192,
+  "b": 119
+ },
+ {
+  "code": "Gamma-0098",
+  "name": "Tan Very Light (≈DMC-738)",
+  "r": 236,
+  "g": 204,
+  "b": 158
+ },
+ {
+  "code": "Gamma-0803",
+  "name": "Tan Very Light (≈DMC-738)",
+  "r": 236,
+  "g": 204,
+  "b": 158
+ },
+ {
+  "code": "Gamma-0018",
+  "name": "Tan Ult Vy Lt (≈DMC-739)",
+  "r": 248,
+  "g": 228,
+  "b": 200
+ },
+ {
+  "code": "Gamma-0802",
+  "name": "Tan Ult Vy Lt (≈DMC-739)",
+  "r": 248,
+  "g": 228,
+  "b": 200
+ },
+ {
+  "code": "Gamma-3196",
+  "name": "Tangerine (≈DMC-740)",
+  "r": 255,
+  "g": 139,
+  "b": 0
+ },
+ {
+  "code": "Gamma-0105",
+  "name": "Tangerine Med (≈DMC-741)",
+  "r": 255,
+  "g": 163,
+  "b": 43
+ },
+ {
+  "code": "Gamma-3195",
+  "name": "Tangerine Med (≈DMC-741)",
+  "r": 255,
+  "g": 163,
+  "b": 43
+ },
+ {
+  "code": "Gamma-0019",
+  "name": "Tangerine Light (≈DMC-742)",
+  "r": 255,
+  "g": 191,
+  "b": 87
+ },
+ {
+  "code": "Gamma-0104",
+  "name": "Yellow Med (≈DMC-743)",
+  "r": 254,
+  "g": 211,
+  "b": 118
+ },
+ {
+  "code": "Gamma-0020",
+  "name": "Yellow Pale (≈DMC-744)",
+  "r": 255,
+  "g": 231,
+  "b": 147
+ },
+ {
+  "code": "Gamma-0021",
+  "name": "Yellow Pale Light (≈DMC-745)",
+  "r": 255,
+  "g": 233,
+  "b": 173
+ },
+ {
+  "code": "Gamma-3187",
+  "name": "Off White (≈DMC-746)",
+  "r": 252,
+  "g": 252,
+  "b": 238
+ },
+ {
+  "code": "Gamma-0852",
+  "name": "Peacock Blue Vy Lt (≈DMC-747)",
+  "r": 229,
+  "g": 252,
+  "b": 253
+ },
+ {
+  "code": "Gamma-3025",
+  "name": "Peach Light (≈DMC-754)",
+  "r": 247,
+  "g": 203,
+  "b": 191
+ },
+ {
+  "code": "Gamma-0051",
+  "name": "Terra Cotta Vy Lt (≈DMC-758)",
+  "r": 238,
+  "g": 170,
+  "b": 155
+ },
+ {
+  "code": "Gamma-3012",
+  "name": "Salmon (≈DMC-760)",
+  "r": 245,
+  "g": 173,
+  "b": 173
+ },
+ {
+  "code": "Gamma-3011",
+  "name": "Salmon Light (≈DMC-761)",
+  "r": 255,
+  "g": 201,
+  "b": 201
+ },
+ {
+  "code": "Gamma-3231",
+  "name": "Pearl Gray Vy Lt (≈DMC-762)",
+  "r": 236,
+  "g": 236,
+  "b": 236
+ },
+ {
+  "code": "Gamma-0500",
+  "name": "Yellow Green Vy Lt (≈DMC-772)",
+  "r": 228,
+  "g": 236,
+  "b": 212
+ },
+ {
+  "code": "Gamma-0753",
+  "name": "Baby Blue Very Light (≈DMC-775)",
+  "r": 217,
+  "g": 235,
+  "b": 241
+ },
+ {
+  "code": "Gamma-3087",
+  "name": "Pink Medium (≈DMC-776)",
+  "r": 252,
+  "g": 176,
+  "b": 185
+ },
+ {
+  "code": "Gamma-0406",
+  "name": "Raspberry Very Dark (≈DMC-777)",
+  "r": 145,
+  "g": 53,
+  "b": 70
+ },
+ {
+  "code": "Gamma-0876",
+  "name": "Antique Mauve Vy Lt (≈DMC-778)",
+  "r": 223,
+  "g": 179,
+  "b": 187
+ },
+ {
+  "code": "Gamma-3249",
+  "name": "Cocoa Dark (≈DMC-779)",
+  "r": 98,
+  "g": 75,
+  "b": 69
+ },
+ {
+  "code": "Gamma-0216",
+  "name": "Topaz Ultra Vy Dk (≈DMC-780)",
+  "r": 148,
+  "g": 99,
+  "b": 26
+ },
+ {
+  "code": "Gamma-3186",
+  "name": "Topaz Ultra Vy Dk (≈DMC-780)",
+  "r": 148,
+  "g": 99,
+  "b": 26
+ },
+ {
+  "code": "Gamma-0215",
+  "name": "Topaz Very Dark (≈DMC-781)",
+  "r": 162,
+  "g": 109,
+  "b": 32
+ },
+ {
+  "code": "Gamma-2135",
+  "name": "Topaz Very Dark (≈DMC-781)",
+  "r": 162,
+  "g": 109,
+  "b": 32
+ },
+ {
+  "code": "Gamma-3185",
+  "name": "Topaz Dark (≈DMC-782)",
+  "r": 174,
+  "g": 119,
+  "b": 32
+ },
+ {
+  "code": "Gamma-0097",
+  "name": "Topaz Medium (≈DMC-783)",
+  "r": 206,
+  "g": 145,
+  "b": 36
+ },
+ {
+  "code": "Gamma-0214",
+  "name": "Topaz Medium (≈DMC-783)",
+  "r": 206,
+  "g": 145,
+  "b": 36
+ },
+ {
+  "code": "Gamma-0308",
+  "name": "Cornflower Blue V D (≈DMC-791)",
+  "r": 70,
+  "g": 69,
+  "b": 99
+ },
+ {
+  "code": "Gamma-0080",
+  "name": "Cornflower Blue Dark (≈DMC-792)",
+  "r": 85,
+  "g": 91,
+  "b": 123
+ },
+ {
+  "code": "Gamma-3111",
+  "name": "Cornflower Blue Med (≈DMC-793)",
+  "r": 112,
+  "g": 125,
+  "b": 162
+ },
+ {
+  "code": "Gamma-0023",
+  "name": "Cornflower Blue Light (≈DMC-794)",
+  "r": 143,
+  "g": 156,
+  "b": 193
+ },
+ {
+  "code": "Gamma-0756",
+  "name": "Cornflower Blue Light (≈DMC-794)",
+  "r": 143,
+  "g": 156,
+  "b": 193
+ },
+ {
+  "code": "Gamma-0083",
+  "name": "Royal Blue Dark (≈DMC-796)",
+  "r": 17,
+  "g": 65,
+  "b": 109
+ },
+ {
+  "code": "Gamma-0306",
+  "name": "Royal Blue (≈DMC-797)",
+  "r": 19,
+  "g": 71,
+  "b": 125
+ },
+ {
+  "code": "Gamma-0082",
+  "name": "Delft Blue Dark (≈DMC-798)",
+  "r": 70,
+  "g": 106,
+  "b": 142
+ },
+ {
+  "code": "Gamma-0005",
+  "name": "Delft Blue Medium (≈DMC-799)",
+  "r": 116,
+  "g": 142,
+  "b": 182
+ },
+ {
+  "code": "Gamma-3113",
+  "name": "Delft Blue Medium (≈DMC-799)",
+  "r": 116,
+  "g": 142,
+  "b": 182
+ },
+ {
+  "code": "Gamma-0027",
+  "name": "Delft Blue Pale (≈DMC-800)",
+  "r": 192,
+  "g": 204,
+  "b": 222
+ },
+ {
+  "code": "Gamma-0055",
+  "name": "Coffee Brown Dk (≈DMC-801)",
+  "r": 101,
+  "g": 57,
+  "b": 25
+ },
+ {
+  "code": "Gamma-0657",
+  "name": "Coffee Brown Dk (≈DMC-801)",
+  "r": 101,
+  "g": 57,
+  "b": 25
+ },
+ {
+  "code": "Gamma-3128",
+  "name": "Peacock Blue Dark (≈DMC-806)",
+  "r": 61,
+  "g": 149,
+  "b": 165
+ },
+ {
+  "code": "Gamma-3127",
+  "name": "Peacock Blue (≈DMC-807)",
+  "r": 100,
+  "g": 171,
+  "b": 186
+ },
+ {
+  "code": "Gamma-0304",
+  "name": "Delft Blue (≈DMC-809)",
+  "r": 148,
+  "g": 168,
+  "b": 198
+ },
+ {
+  "code": "Gamma-3116",
+  "name": "Blue Light (≈DMC-813)",
+  "r": 161,
+  "g": 194,
+  "b": 215
+ },
+ {
+  "code": "Gamma-0407",
+  "name": "Garnet Dark (≈DMC-814)",
+  "r": 123,
+  "g": 0,
+  "b": 27
+ },
+ {
+  "code": "Gamma-0409",
+  "name": "Garnet Dark (≈DMC-814)",
+  "r": 123,
+  "g": 0,
+  "b": 27
+ },
+ {
+  "code": "Gamma-0867",
+  "name": "Garnet Medium (≈DMC-815)",
+  "r": 135,
+  "g": 7,
+  "b": 31
+ },
+ {
+  "code": "Gamma-0869",
+  "name": "Garnet (≈DMC-816)",
+  "r": 151,
+  "g": 11,
+  "b": 35
+ },
+ {
+  "code": "Gamma-0024",
+  "name": "Coral Red Very Dark (≈DMC-817)",
+  "r": 187,
+  "g": 5,
+  "b": 31
+ },
+ {
+  "code": "Gamma-0902",
+  "name": "Baby Pink (≈DMC-818)",
+  "r": 255,
+  "g": 223,
+  "b": 217
+ },
+ {
+  "code": "Gamma-0025",
+  "name": "Baby Pink Light (≈DMC-819)",
+  "r": 255,
+  "g": 238,
+  "b": 235
+ },
+ {
+  "code": "Gamma-3114",
+  "name": "Royal Blue Very Dark (≈DMC-820)",
+  "r": 14,
+  "g": 54,
+  "b": 92
+ },
+ {
+  "code": "Gamma-3225",
+  "name": "Beige Gray Light (≈DMC-822)",
+  "r": 231,
+  "g": 226,
+  "b": 211
+ },
+ {
+  "code": "Gamma-0003",
+  "name": "Blue Very Dark (≈DMC-824)",
+  "r": 57,
+  "g": 105,
+  "b": 135
+ },
+ {
+  "code": "Gamma-5135",
+  "name": "Blue Very Dark (≈DMC-824)",
+  "r": 57,
+  "g": 105,
+  "b": 135
+ },
+ {
+  "code": "Gamma-0084",
+  "name": "Blue Dark (≈DMC-825)",
+  "r": 71,
+  "g": 129,
+  "b": 165
+ },
+ {
+  "code": "Gamma-0512",
+  "name": "Blue Medium (≈DMC-826)",
+  "r": 107,
+  "g": 158,
+  "b": 191
+ },
+ {
+  "code": "Gamma-3115",
+  "name": "Blue Very Light (≈DMC-827)",
+  "r": 189,
+  "g": 221,
+  "b": 237
+ },
+ {
+  "code": "Gamma-3053",
+  "name": "Sky Blue Vy Lt (≈DMC-828)",
+  "r": 197,
+  "g": 232,
+  "b": 237
+ },
+ {
+  "code": "Gamma-3178",
+  "name": "Golden Olive Vy Dk (≈DMC-829)",
+  "r": 126,
+  "g": 107,
+  "b": 66
+ },
+ {
+  "code": "Gamma-3177",
+  "name": "Golden Olive Dk (≈DMC-830)",
+  "r": 141,
+  "g": 120,
+  "b": 75
+ },
+ {
+  "code": "Gamma-0655",
+  "name": "Golden Olive Dk (≈DMC-830)",
+  "r": 141,
+  "g": 120,
+  "b": 75
+ },
+ {
+  "code": "Gamma-0094",
+  "name": "Golden Olive Md (≈DMC-831)",
+  "r": 170,
+  "g": 143,
+  "b": 86
+ },
+ {
+  "code": "Gamma-0654",
+  "name": "Golden Olive (≈DMC-832)",
+  "r": 189,
+  "g": 155,
+  "b": 81
+ },
+ {
+  "code": "Gamma-3176",
+  "name": "Golden Olive Lt (≈DMC-833)",
+  "r": 200,
+  "g": 171,
+  "b": 108
+ },
+ {
+  "code": "Gamma-3069",
+  "name": "Golden Olive Vy Lt (≈DMC-834)",
+  "r": 219,
+  "g": 190,
+  "b": 127
+ },
+ {
+  "code": "Gamma-0811",
+  "name": "Beige Brown Vy Dk (≈DMC-838)",
+  "r": 89,
+  "g": 73,
+  "b": 55
+ },
+ {
+  "code": "Gamma-3222",
+  "name": "Beige Brown Dk (≈DMC-839)",
+  "r": 103,
+  "g": 85,
+  "b": 65
+ },
+ {
+  "code": "Gamma-3221",
+  "name": "Beige Brown Med (≈DMC-840)",
+  "r": 154,
+  "g": 124,
+  "b": 92
+ },
+ {
+  "code": "Gamma-0057",
+  "name": "Beige Brown Lt (≈DMC-841)",
+  "r": 182,
+  "g": 155,
+  "b": 126
+ },
+ {
+  "code": "Gamma-3220",
+  "name": "Beige Brown Vy Lt (≈DMC-842)",
+  "r": 209,
+  "g": 186,
+  "b": 161
+ },
+ {
+  "code": "Gamma-3183",
+  "name": "Hazelnut Brown V Dk (≈DMC-869)",
+  "r": 131,
+  "g": 94,
+  "b": 57
+ },
+ {
+  "code": "Gamma-3152",
+  "name": "Pistachio Grn Ult V D (≈DMC-890)",
+  "r": 23,
+  "g": 73,
+  "b": 35
+ },
+ {
+  "code": "Gamma-0118",
+  "name": "Carnation Dark (≈DMC-891)",
+  "r": 255,
+  "g": 87,
+  "b": 115
+ },
+ {
+  "code": "Gamma-3078",
+  "name": "Carnation Medium (≈DMC-892)",
+  "r": 255,
+  "g": 121,
+  "b": 140
+ },
+ {
+  "code": "Gamma-0116",
+  "name": "Carnation Light (≈DMC-893)",
+  "r": 252,
+  "g": 144,
+  "b": 162
+ },
+ {
+  "code": "Gamma-3077",
+  "name": "Carnation Very Light (≈DMC-894)",
+  "r": 255,
+  "g": 178,
+  "b": 187
+ },
+ {
+  "code": "Gamma-0720",
+  "name": "Hunter Green Vy Dk (≈DMC-895)",
+  "r": 27,
+  "g": 83,
+  "b": 0
+ },
+ {
+  "code": "Gamma-0220",
+  "name": "Coffee Brown Vy Dk (≈DMC-898)",
+  "r": 73,
+  "g": 42,
+  "b": 19
+ },
+ {
+  "code": "Gamma-3088",
+  "name": "Rose Medium (≈DMC-899)",
+  "r": 242,
+  "g": 118,
+  "b": 136
+ },
+ {
+  "code": "Gamma-3201",
+  "name": "Burnt Orange Dark (≈DMC-900)",
+  "r": 209,
+  "g": 88,
+  "b": 7
+ },
+ {
+  "code": "Gamma-0028",
+  "name": "Garnet Very Dark (≈DMC-902)",
+  "r": 130,
+  "g": 38,
+  "b": 55
+ },
+ {
+  "code": "Gamma-0410",
+  "name": "Garnet Very Dark (≈DMC-902)",
+  "r": 130,
+  "g": 38,
+  "b": 55
+ },
+ {
+  "code": "Gamma-0870",
+  "name": "Garnet Very Dark (≈DMC-902)",
+  "r": 130,
+  "g": 38,
+  "b": 55
+ },
+ {
+  "code": "Gamma-0029",
+  "name": "Parrot Green V Dk (≈DMC-904)",
+  "r": 85,
+  "g": 120,
+  "b": 34
+ },
+ {
+  "code": "Gamma-0030",
+  "name": "Parrot Green Dk (≈DMC-905)",
+  "r": 98,
+  "g": 138,
+  "b": 40
+ },
+ {
+  "code": "Gamma-3160",
+  "name": "Parrot Green Md (≈DMC-906)",
+  "r": 127,
+  "g": 179,
+  "b": 53
+ },
+ {
+  "code": "Gamma-3159",
+  "name": "Parrot Green Lt (≈DMC-907)",
+  "r": 199,
+  "g": 230,
+  "b": 102
+ },
+ {
+  "code": "Gamma-0013",
+  "name": "Emerald Green Vy Dk (≈DMC-909)",
+  "r": 21,
+  "g": 111,
+  "b": 73
+ },
+ {
+  "code": "Gamma-0088",
+  "name": "Emerald Green Dark (≈DMC-910)",
+  "r": 24,
+  "g": 126,
+  "b": 86
+ },
+ {
+  "code": "Gamma-0015",
+  "name": "Emerald Green Med (≈DMC-911)",
+  "r": 24,
+  "g": 144,
+  "b": 101
+ },
+ {
+  "code": "Gamma-0504",
+  "name": "Emerald Green Lt (≈DMC-912)",
+  "r": 27,
+  "g": 157,
+  "b": 107
+ },
+ {
+  "code": "Gamma-3148",
+  "name": "Nile Green Med (≈DMC-913)",
+  "r": 109,
+  "g": 171,
+  "b": 119
+ },
+ {
+  "code": "Gamma-3106",
+  "name": "Plum Dark (≈DMC-915)",
+  "r": 130,
+  "g": 0,
+  "b": 67
+ },
+ {
+  "code": "Gamma-0031",
+  "name": "Plum Medium (≈DMC-917)",
+  "r": 155,
+  "g": 19,
+  "b": 89
+ },
+ {
+  "code": "Gamma-0771",
+  "name": "Red?Copper Dark (≈DMC-918)",
+  "r": 130,
+  "g": 52,
+  "b": 10
+ },
+ {
+  "code": "Gamma-3206",
+  "name": "Red?Copper (≈DMC-919)",
+  "r": 166,
+  "g": 69,
+  "b": 16
+ },
+ {
+  "code": "Gamma-0032",
+  "name": "Copper Med (≈DMC-920)",
+  "r": 172,
+  "g": 84,
+  "b": 20
+ },
+ {
+  "code": "Gamma-3205",
+  "name": "Copper (≈DMC-921)",
+  "r": 198,
+  "g": 98,
+  "b": 24
+ },
+ {
+  "code": "Gamma-0046",
+  "name": "Copper Light (≈DMC-922)",
+  "r": 226,
+  "g": 115,
+  "b": 35
+ },
+ {
+  "code": "Gamma-0666",
+  "name": "Gray Green Vy Dark (≈DMC-924)",
+  "r": 86,
+  "g": 106,
+  "b": 106
+ },
+ {
+  "code": "Gamma-0664",
+  "name": "Gray Green Med (≈DMC-926)",
+  "r": 152,
+  "g": 174,
+  "b": 174
+ },
+ {
+  "code": "Gamma-3146",
+  "name": "Gray Green Med (≈DMC-926)",
+  "r": 152,
+  "g": 174,
+  "b": 174
+ },
+ {
+  "code": "Gamma-0662",
+  "name": "Gray Green Light (≈DMC-927)",
+  "r": 189,
+  "g": 203,
+  "b": 203
+ },
+ {
+  "code": "Gamma-0663",
+  "name": "Gray Green Light (≈DMC-927)",
+  "r": 189,
+  "g": 203,
+  "b": 203
+ },
+ {
+  "code": "Gamma-0661",
+  "name": "Gray Green Vy Lt (≈DMC-928)",
+  "r": 221,
+  "g": 227,
+  "b": 227
+ },
+ {
+  "code": "Gamma-0971",
+  "name": "Antique Blue Dark (≈DMC-930)",
+  "r": 69,
+  "g": 92,
+  "b": 113
+ },
+ {
+  "code": "Gamma-0970",
+  "name": "Antique Blue Medium (≈DMC-931)",
+  "r": 106,
+  "g": 133,
+  "b": 158
+ },
+ {
+  "code": "Gamma-0755",
+  "name": "Antique Blue Light (≈DMC-932)",
+  "r": 162,
+  "g": 181,
+  "b": 198
+ },
+ {
+  "code": "Gamma-0155",
+  "name": "Avocado Grn Black (≈DMC-934)",
+  "r": 49,
+  "g": 57,
+  "b": 25
+ },
+ {
+  "code": "Gamma-3164",
+  "name": "Avocado Grn Black (≈DMC-934)",
+  "r": 49,
+  "g": 57,
+  "b": 25
+ },
+ {
+  "code": "Gamma-3163",
+  "name": "Avocado Green Dk (≈DMC-935)",
+  "r": 66,
+  "g": 77,
+  "b": 33
+ },
+ {
+  "code": "Gamma-3162",
+  "name": "Avocado Grn V Dk (≈DMC-936)",
+  "r": 76,
+  "g": 88,
+  "b": 38
+ },
+ {
+  "code": "Gamma-0821",
+  "name": "Avocado Green Md (≈DMC-937)",
+  "r": 98,
+  "g": 113,
+  "b": 51
+ },
+ {
+  "code": "Gamma-0812",
+  "name": "Coffee Brown Ult Dk (≈DMC-938)",
+  "r": 54,
+  "g": 31,
+  "b": 14
+ },
+ {
+  "code": "Gamma-3120",
+  "name": "Navy Blue Very Dark (≈DMC-939)",
+  "r": 27,
+  "g": 40,
+  "b": 83
+ },
+ {
+  "code": "Gamma-3135",
+  "name": "Green Bright Md (≈DMC-943)",
+  "r": 61,
+  "g": 147,
+  "b": 132
+ },
+ {
+  "code": "Gamma-0924",
+  "name": "Tawny (≈DMC-945)",
+  "r": 251,
+  "g": 213,
+  "b": 187
+ },
+ {
+  "code": "Gamma-0044",
+  "name": "Burnt Orange Med (≈DMC-946)",
+  "r": 235,
+  "g": 99,
+  "b": 7
+ },
+ {
+  "code": "Gamma-3200",
+  "name": "Burnt Orange (≈DMC-947)",
+  "r": 255,
+  "g": 123,
+  "b": 77
+ },
+ {
+  "code": "Gamma-0309",
+  "name": "Peach Very Light (≈DMC-948)",
+  "r": 254,
+  "g": 231,
+  "b": 218
+ },
+ {
+  "code": "Gamma-3024",
+  "name": "Peach Very Light (≈DMC-948)",
+  "r": 254,
+  "g": 231,
+  "b": 218
+ },
+ {
+  "code": "Gamma-3030",
+  "name": "Desert Sand Light (≈DMC-950)",
+  "r": 238,
+  "g": 211,
+  "b": 196
+ },
+ {
+  "code": "Gamma-3021",
+  "name": "Tawny Light (≈DMC-951)",
+  "r": 255,
+  "g": 226,
+  "b": 207
+ },
+ {
+  "code": "Gamma-0502",
+  "name": "Nile Green (≈DMC-954)",
+  "r": 136,
+  "g": 186,
+  "b": 145
+ },
+ {
+  "code": "Gamma-3147",
+  "name": "Nile Green Light (≈DMC-955)",
+  "r": 162,
+  "g": 214,
+  "b": 173
+ },
+ {
+  "code": "Gamma-3080",
+  "name": "Geranium (≈DMC-956)",
+  "r": 255,
+  "g": 145,
+  "b": 145
+ },
+ {
+  "code": "Gamma-3079",
+  "name": "Geranium Pale (≈DMC-957)",
+  "r": 253,
+  "g": 181,
+  "b": 181
+ },
+ {
+  "code": "Gamma-0606",
+  "name": "Sea Green Dark (≈DMC-958)",
+  "r": 62,
+  "g": 182,
+  "b": 161
+ },
+ {
+  "code": "Gamma-0605",
+  "name": "Sea Green Med (≈DMC-959)",
+  "r": 89,
+  "g": 199,
+  "b": 180
+ },
+ {
+  "code": "Gamma-3083",
+  "name": "Dusty Rose Dark (≈DMC-961)",
+  "r": 207,
+  "g": 115,
+  "b": 115
+ },
+ {
+  "code": "Gamma-3082",
+  "name": "Dusty Rose Medium (≈DMC-962)",
+  "r": 230,
+  "g": 138,
+  "b": 138
+ },
+ {
+  "code": "Gamma-0201",
+  "name": "Dusty Rose Ult Vy Lt (≈DMC-963)",
+  "r": 255,
+  "g": 215,
+  "b": 215
+ },
+ {
+  "code": "Gamma-3132",
+  "name": "Sea Green Light (≈DMC-964)",
+  "r": 169,
+  "g": 226,
+  "b": 216
+ },
+ {
+  "code": "Gamma-3150",
+  "name": "Jade Ultra Vy Lt (≈DMC-966)",
+  "r": 185,
+  "g": 215,
+  "b": 192
+ },
+ {
+  "code": "Gamma-0310",
+  "name": "Apricot Very Light (≈DMC-967)",
+  "r": 255,
+  "g": 222,
+  "b": 213
+ },
+ {
+  "code": "Gamma-3199",
+  "name": "Pumpkin Light (≈DMC-970)",
+  "r": 247,
+  "g": 139,
+  "b": 19
+ },
+ {
+  "code": "Gamma-3198",
+  "name": "Pumpkin (≈DMC-971)",
+  "r": 246,
+  "g": 127,
+  "b": 0
+ },
+ {
+  "code": "Gamma-3197",
+  "name": "Canary Deep (≈DMC-972)",
+  "r": 255,
+  "g": 181,
+  "b": 21
+ },
+ {
+  "code": "Gamma-0042",
+  "name": "Canary Bright (≈DMC-973)",
+  "r": 255,
+  "g": 227,
+  "b": 0
+ },
+ {
+  "code": "Gamma-5165",
+  "name": "Canary Bright (≈DMC-973)",
+  "r": 255,
+  "g": 227,
+  "b": 0
+ },
+ {
+  "code": "Gamma-0928",
+  "name": "Golden Brown Dk (≈DMC-975)",
+  "r": 145,
+  "g": 79,
+  "b": 18
+ },
+ {
+  "code": "Gamma-0049",
+  "name": "Golden Brown Med (≈DMC-976)",
+  "r": 194,
+  "g": 129,
+  "b": 66
+ },
+ {
+  "code": "Gamma-3210",
+  "name": "Golden Brown Light (≈DMC-977)",
+  "r": 220,
+  "g": 156,
+  "b": 86
+ },
+ {
+  "code": "Gamma-3154",
+  "name": "Forest Green Vy Dk (≈DMC-986)",
+  "r": 64,
+  "g": 82,
+  "b": 48
+ },
+ {
+  "code": "Gamma-0718",
+  "name": "Forest Green Dk (≈DMC-987)",
+  "r": 88,
+  "g": 113,
+  "b": 65
+ },
+ {
+  "code": "Gamma-0717",
+  "name": "Forest Green Med (≈DMC-988)",
+  "r": 115,
+  "g": 139,
+  "b": 91
+ },
+ {
+  "code": "Gamma-3153",
+  "name": "Forest Green Med (≈DMC-988)",
+  "r": 115,
+  "g": 139,
+  "b": 91
+ },
+ {
+  "code": "Gamma-0033",
+  "name": "Forest Green (≈DMC-989)",
+  "r": 141,
+  "g": 166,
+  "b": 117
+ },
+ {
+  "code": "Gamma-3139",
+  "name": "Aquamarine Dk (≈DMC-991)",
+  "r": 71,
+  "g": 123,
+  "b": 110
+ },
+ {
+  "code": "Gamma-0506",
+  "name": "Aquamarine Dk (≈DMC-991)",
+  "r": 71,
+  "g": 123,
+  "b": 110
+ },
+ {
+  "code": "Gamma-3060",
+  "name": "Aquamarine Lt (≈DMC-992)",
+  "r": 111,
+  "g": 174,
+  "b": 159
+ },
+ {
+  "code": "Gamma-3137",
+  "name": "Aquamarine Vy Lt (≈DMC-993)",
+  "r": 144,
+  "g": 192,
+  "b": 180
+ },
+ {
+  "code": "Gamma-0086",
+  "name": "Electric Blue Dark (≈DMC-995)",
+  "r": 38,
+  "g": 150,
+  "b": 182
+ },
+ {
+  "code": "Gamma-3121",
+  "name": "Electric Blue Medium (≈DMC-996)",
+  "r": 48,
+  "g": 194,
+  "b": 236
+ },
+ {
+  "code": "Gamma-3174",
+  "name": "Khaki Green Dk (≈DMC-3011)",
+  "r": 137,
+  "g": 138,
+  "b": 88
+ },
+ {
+  "code": "Gamma-3067",
+  "name": "Khaki Green Md (≈DMC-3012)",
+  "r": 166,
+  "g": 167,
+  "b": 93
+ },
+ {
+  "code": "Gamma-3066",
+  "name": "Khaki Green Lt (≈DMC-3013)",
+  "r": 185,
+  "g": 185,
+  "b": 130
+ },
+ {
+  "code": "Gamma-3228",
+  "name": "Brown Gray Vy Dk (≈DMC-3021)",
+  "r": 79,
+  "g": 75,
+  "b": 65
+ },
+ {
+  "code": "Gamma-3040",
+  "name": "Brown Gray Med (≈DMC-3022)",
+  "r": 142,
+  "g": 144,
+  "b": 120
+ },
+ {
+  "code": "Gamma-3039",
+  "name": "Brown Gray Light (≈DMC-3023)",
+  "r": 177,
+  "g": 170,
+  "b": 151
+ },
+ {
+  "code": "Gamma-3038",
+  "name": "Brown Gray Vy Lt (≈DMC-3024)",
+  "r": 235,
+  "g": 234,
+  "b": 231
+ },
+ {
+  "code": "Gamma-3224",
+  "name": "Mocha Brown Vy Dk (≈DMC-3031)",
+  "r": 75,
+  "g": 60,
+  "b": 42
+ },
+ {
+  "code": "Gamma-3226",
+  "name": "Mocha Brown Med (≈DMC-3032)",
+  "r": 179,
+  "g": 159,
+  "b": 139
+ },
+ {
+  "code": "Gamma-0009",
+  "name": "Mocha Brown Vy Lt (≈DMC-3033)",
+  "r": 227,
+  "g": 216,
+  "b": 204
+ },
+ {
+  "code": "Gamma-3017",
+  "name": "Antique Violet Medium (≈DMC-3041)",
+  "r": 149,
+  "g": 111,
+  "b": 124
+ },
+ {
+  "code": "Gamma-0417",
+  "name": "Antique Violet Light (≈DMC-3042)",
+  "r": 183,
+  "g": 157,
+  "b": 167
+ },
+ {
+  "code": "Gamma-3018",
+  "name": "Yellow Beige Dk (≈DMC-3045)",
+  "r": 188,
+  "g": 150,
+  "b": 106
+ },
+ {
+  "code": "Gamma-0093",
+  "name": "Yellow Beige Md (≈DMC-3046)",
+  "r": 216,
+  "g": 188,
+  "b": 154
+ },
+ {
+  "code": "Gamma-0095",
+  "name": "Yellow Beige Lt (≈DMC-3047)",
+  "r": 231,
+  "g": 214,
+  "b": 193
+ },
+ {
+  "code": "Gamma-0035",
+  "name": "Green Gray Dk (≈DMC-3051)",
+  "r": 95,
+  "g": 102,
+  "b": 72
+ },
+ {
+  "code": "Gamma-3064",
+  "name": "Green Gray Md (≈DMC-3052)",
+  "r": 136,
+  "g": 146,
+  "b": 104
+ },
+ {
+  "code": "Gamma-0091",
+  "name": "Green Gray (≈DMC-3053)",
+  "r": 156,
+  "g": 164,
+  "b": 130
+ },
+ {
+  "code": "Gamma-0925",
+  "name": "Desert Sand (≈DMC-3064)",
+  "r": 196,
+  "g": 142,
+  "b": 112
+ },
+ {
+  "code": "Gamma-3043",
+  "name": "Beaver Gray Vy Lt (≈DMC-3072)",
+  "r": 230,
+  "g": 232,
+  "b": 232
+ },
+ {
+  "code": "Gamma-0101",
+  "name": "Golden Yellow Vy Lt (≈DMC-3078)",
+  "r": 253,
+  "g": 249,
+  "b": 205
+ },
+ {
+  "code": "Gamma-0102",
+  "name": "Golden Yellow Vy Lt (≈DMC-3078)",
+  "r": 253,
+  "g": 249,
+  "b": 205
+ },
+ {
+  "code": "Gamma-3051",
+  "name": "Baby Blue Light (≈DMC-3325)",
+  "r": 184,
+  "g": 210,
+  "b": 230
+ },
+ {
+  "code": "Gamma-0066",
+  "name": "Rose Light (≈DMC-3326)",
+  "r": 251,
+  "g": 173,
+  "b": 180
+ },
+ {
+  "code": "Gamma-3072",
+  "name": "Salmon Dark (≈DMC-3328)",
+  "r": 227,
+  "g": 109,
+  "b": 109
+ },
+ {
+  "code": "Gamma-3202",
+  "name": "Apricot Med (≈DMC-3340)",
+  "r": 255,
+  "g": 131,
+  "b": 111
+ },
+ {
+  "code": "Gamma-0312",
+  "name": "Apricot (≈DMC-3341)",
+  "r": 252,
+  "g": 171,
+  "b": 152
+ },
+ {
+  "code": "Gamma-3156",
+  "name": "Hunter Green Dk (≈DMC-3345)",
+  "r": 27,
+  "g": 89,
+  "b": 21
+ },
+ {
+  "code": "Gamma-3155",
+  "name": "Hunter Green (≈DMC-3346)",
+  "r": 64,
+  "g": 106,
+  "b": 58
+ },
+ {
+  "code": "Gamma-0614",
+  "name": "Yellow Green Med (≈DMC-3347)",
+  "r": 113,
+  "g": 147,
+  "b": 92
+ },
+ {
+  "code": "Gamma-6115",
+  "name": "Yellow Green Lt (≈DMC-3348)",
+  "r": 204,
+  "g": 217,
+  "b": 177
+ },
+ {
+  "code": "Gamma-0904",
+  "name": "Dusty Rose Light (≈DMC-3354)",
+  "r": 228,
+  "g": 166,
+  "b": 172
+ },
+ {
+  "code": "Gamma-3091",
+  "name": "Dusty Rose Light (≈DMC-3354)",
+  "r": 228,
+  "g": 166,
+  "b": 172
+ },
+ {
+  "code": "Gamma-0823",
+  "name": "Pine Green Dk (≈DMC-3362)",
+  "r": 94,
+  "g": 107,
+  "b": 71
+ },
+ {
+  "code": "Gamma-0036",
+  "name": "Pine Green Md (≈DMC-3363)",
+  "r": 114,
+  "g": 130,
+  "b": 86
+ },
+ {
+  "code": "Gamma-3168",
+  "name": "Pine Green (≈DMC-3364)",
+  "r": 131,
+  "g": 151,
+  "b": 95
+ },
+ {
+  "code": "Gamma-3219",
+  "name": "Black Brown (≈DMC-3371)",
+  "r": 30,
+  "g": 17,
+  "b": 8
+ },
+ {
+  "code": "Gamma-0072",
+  "name": "Plum Light (≈DMC-3607)",
+  "r": 197,
+  "g": 73,
+  "b": 137
+ },
+ {
+  "code": "Gamma-0609",
+  "name": "Plum Very Light (≈DMC-3608)",
+  "r": 234,
+  "g": 156,
+  "b": 196
+ },
+ {
+  "code": "Gamma-0037",
+  "name": "Plum Ultra Light (≈DMC-3609)",
+  "r": 244,
+  "g": 174,
+  "b": 213
+ },
+ {
+  "code": "Gamma-6080",
+  "name": "Plum Ultra Light (≈DMC-3609)",
+  "r": 244,
+  "g": 174,
+  "b": 213
+ },
+ {
+  "code": "Gamma-0038",
+  "name": "Mauve Very Dark (≈DMC-3685)",
+  "r": 136,
+  "g": 21,
+  "b": 49
+ },
+ {
+  "code": "Gamma-0906",
+  "name": "Mauve (≈DMC-3687)",
+  "r": 201,
+  "g": 107,
+  "b": 112
+ },
+ {
+  "code": "Gamma-0905",
+  "name": "Mauve Medium (≈DMC-3688)",
+  "r": 231,
+  "g": 169,
+  "b": 172
+ },
+ {
+  "code": "Gamma-3093",
+  "name": "Mauve Light (≈DMC-3689)",
+  "r": 251,
+  "g": 191,
+  "b": 194
+ },
+ {
+  "code": "Gamma-3076",
+  "name": "Melon Dark (≈DMC-3705)",
+  "r": 255,
+  "g": 121,
+  "b": 146
+ },
+ {
+  "code": "Gamma-3075",
+  "name": "Melon Medium (≈DMC-3706)",
+  "r": 255,
+  "g": 173,
+  "b": 188
+ },
+ {
+  "code": "Gamma-3074",
+  "name": "Melon Light (≈DMC-3708)",
+  "r": 255,
+  "g": 203,
+  "b": 213
+ },
+ {
+  "code": "Gamma-3071",
+  "name": "Salmon Medium (≈DMC-3712)",
+  "r": 241,
+  "g": 135,
+  "b": 135
+ },
+ {
+  "code": "Gamma-3010",
+  "name": "Salmon Very Light (≈DMC-3713)",
+  "r": 255,
+  "g": 226,
+  "b": 226
+ },
+ {
+  "code": "Gamma-3081",
+  "name": "Dusty Rose Med Vy Lt (≈DMC-3716)",
+  "r": 255,
+  "g": 189,
+  "b": 189
+ },
+ {
+  "code": "Gamma-3096",
+  "name": "Shell Pink Dark (≈DMC-3721)",
+  "r": 161,
+  "g": 75,
+  "b": 81
+ },
+ {
+  "code": "Gamma-3015",
+  "name": "Shell Pink Med (≈DMC-3722)",
+  "r": 188,
+  "g": 108,
+  "b": 100
+ },
+ {
+  "code": "Gamma-0879",
+  "name": "Antique Mauve Dark (≈DMC-3726)",
+  "r": 155,
+  "g": 91,
+  "b": 102
+ },
+ {
+  "code": "Gamma-3016",
+  "name": "Antique Mauve Light (≈DMC-3727)",
+  "r": 219,
+  "g": 169,
+  "b": 178
+ },
+ {
+  "code": "Gamma-3092",
+  "name": "Dusty Rose Very Dark (≈DMC-3731)",
+  "r": 218,
+  "g": 103,
+  "b": 131
+ },
+ {
+  "code": "Gamma-0065",
+  "name": "Dusty Rose (≈DMC-3733)",
+  "r": 232,
+  "g": 135,
+  "b": 155
+ },
+ {
+  "code": "Gamma-3101",
+  "name": "Antique Violet Dark (≈DMC-3740)",
+  "r": 120,
+  "g": 87,
+  "b": 98
+ },
+ {
+  "code": "Gamma-0725",
+  "name": "Antique Violet Vy Lt (≈DMC-3743)",
+  "r": 215,
+  "g": 203,
+  "b": 211
+ },
+ {
+  "code": "Gamma-0416",
+  "name": "Antique Violet Vy Lt (≈DMC-3743)",
+  "r": 215,
+  "g": 203,
+  "b": 211
+ },
+ {
+  "code": "Gamma-3110",
+  "name": "Blue Violet Dark (≈DMC-3746)",
+  "r": 119,
+  "g": 107,
+  "b": 152
+ },
+ {
+  "code": "Gamma-3109",
+  "name": "Blue Violet Vy Lt (≈DMC-3747)",
+  "r": 211,
+  "g": 215,
+  "b": 237
+ },
+ {
+  "code": "Gamma-0972",
+  "name": "Antique Blue Very Dk (≈DMC-3750)",
+  "r": 56,
+  "g": 76,
+  "b": 94
+ },
+ {
+  "code": "Gamma-0754",
+  "name": "Antique Blue Very Lt (≈DMC-3752)",
+  "r": 199,
+  "g": 209,
+  "b": 219
+ },
+ {
+  "code": "Gamma-0967",
+  "name": "Antique Blue Ult Vy Lt (≈DMC-3753)",
+  "r": 219,
+  "g": 226,
+  "b": 233
+ },
+ {
+  "code": "Gamma-3117",
+  "name": "Baby Blue (≈DMC-3755)",
+  "r": 147,
+  "g": 180,
+  "b": 206
+ },
+ {
+  "code": "Gamma-0752",
+  "name": "Baby Blue Ult Vy Lt (≈DMC-3756)",
+  "r": 238,
+  "g": 252,
+  "b": 252
+ },
+ {
+  "code": "Gamma-3125",
+  "name": "Wedgewood Med (≈DMC-3760)",
+  "r": 62,
+  "g": 133,
+  "b": 162
+ },
+ {
+  "code": "Gamma-3124",
+  "name": "Sky Blue Light (≈DMC-3761)",
+  "r": 172,
+  "g": 216,
+  "b": 226
+ },
+ {
+  "code": "Gamma-3129",
+  "name": "Peacock Blue Vy Dk (≈DMC-3765)",
+  "r": 52,
+  "g": 127,
+  "b": 140
+ },
+ {
+  "code": "Gamma-0855",
+  "name": "Peacock Blue Light (≈DMC-3766)",
+  "r": 153,
+  "g": 207,
+  "b": 217
+ },
+ {
+  "code": "Gamma-0039",
+  "name": "Gray Green Dark (≈DMC-3768)",
+  "r": 101,
+  "g": 127,
+  "b": 127
+ },
+ {
+  "code": "Gamma-0665",
+  "name": "Gray Green Dark (≈DMC-3768)",
+  "r": 101,
+  "g": 127,
+  "b": 127
+ },
+ {
+  "code": "Gamma-0040",
+  "name": "Tawny Vy Light (≈DMC-3770)",
+  "r": 255,
+  "g": 238,
+  "b": 227
+ },
+ {
+  "code": "Gamma-3026",
+  "name": "Terra Cotta Ult Vy Lt (≈DMC-3771)",
+  "r": 244,
+  "g": 187,
+  "b": 169
+ },
+ {
+  "code": "Gamma-3215",
+  "name": "Desert Sand Vy Dk (≈DMC-3772)",
+  "r": 160,
+  "g": 108,
+  "b": 80
+ },
+ {
+  "code": "Gamma-0052",
+  "name": "Desert Sand Dark (≈DMC-3773)",
+  "r": 182,
+  "g": 117,
+  "b": 82
+ },
+ {
+  "code": "Gamma-3214",
+  "name": "Desert Sand Vy Lt (≈DMC-3774)",
+  "r": 243,
+  "g": 225,
+  "b": 215
+ },
+ {
+  "code": "Gamma-0048",
+  "name": "Mahogany Light (≈DMC-3776)",
+  "r": 207,
+  "g": 121,
+  "b": 57
+ },
+ {
+  "code": "Gamma-3212",
+  "name": "Terra Cotta Vy Dk (≈DMC-3777)",
+  "r": 134,
+  "g": 48,
+  "b": 34
+ },
+ {
+  "code": "Gamma-0767",
+  "name": "Terra Cotta Light (≈DMC-3778)",
+  "r": 217,
+  "g": 137,
+  "b": 120
+ },
+ {
+  "code": "Gamma-3213",
+  "name": "Rosewood Ult Vy Lt (≈DMC-3779)",
+  "r": 248,
+  "g": 202,
+  "b": 200
+ },
+ {
+  "code": "Gamma-3223",
+  "name": "Mocha Brown Dk (≈DMC-3781)",
+  "r": 107,
+  "g": 87,
+  "b": 67
+ },
+ {
+  "code": "Gamma-0915",
+  "name": "Mocha Brown Lt (≈DMC-3782)",
+  "r": 210,
+  "g": 188,
+  "b": 166
+ },
+ {
+  "code": "Gamma-3041",
+  "name": "Mocha Brown Lt (≈DMC-3782)",
+  "r": 210,
+  "g": 188,
+  "b": 166
+ },
+ {
+  "code": "Gamma-3227",
+  "name": "Brown Gray Dark (≈DMC-3787)",
+  "r": 98,
+  "g": 93,
+  "b": 80
+ },
+ {
+  "code": "Gamma-0058",
+  "name": "Beige Gray Ult Dk (≈DMC-3790)",
+  "r": 127,
+  "g": 106,
+  "b": 85
+ },
+ {
+  "code": "Gamma-0919",
+  "name": "Beige Gray Ult Dk (≈DMC-3790)",
+  "r": 127,
+  "g": 106,
+  "b": 85
+ },
+ {
+  "code": "Gamma-3070",
+  "name": "Pewter Gray Vy Dk (≈DMC-3799)",
+  "r": 66,
+  "g": 66,
+  "b": 66
+ },
+ {
+  "code": "Gamma-3260",
+  "name": "Pewter Gray Vy Dk (≈DMC-3799)",
+  "r": 66,
+  "g": 66,
+  "b": 66
+ },
+ {
+  "code": "Gamma-0063",
+  "name": "Melon Very Dark (≈DMC-3801)",
+  "r": 231,
+  "g": 73,
+  "b": 103
+ },
+ {
+  "code": "Gamma-3100",
+  "name": "Antique Mauve Vy Dk (≈DMC-3802)",
+  "r": 113,
+  "g": 65,
+  "b": 73
+ },
+ {
+  "code": "Gamma-3094",
+  "name": "Mauve Dark (≈DMC-3803)",
+  "r": 171,
+  "g": 51,
+  "b": 87
+ },
+ {
+  "code": "Gamma-0907",
+  "name": "Mauve Dark (≈DMC-3803)",
+  "r": 171,
+  "g": 51,
+  "b": 87
+ },
+ {
+  "code": "Gamma-3103",
+  "name": "Cyclamen Pink Dark (≈DMC-3804)",
+  "r": 224,
+  "g": 40,
+  "b": 118
+ },
+ {
+  "code": "Gamma-0069",
+  "name": "Cyclamen Pink (≈DMC-3805)",
+  "r": 243,
+  "g": 71,
+  "b": 139
+ },
+ {
+  "code": "Gamma-0402",
+  "name": "Cyclamen Pink Light (≈DMC-3806)",
+  "r": 255,
+  "g": 140,
+  "b": 174
+ },
+ {
+  "code": "Gamma-0759",
+  "name": "Cornflower Blue (≈DMC-3807)",
+  "r": 96,
+  "g": 103,
+  "b": 140
+ },
+ {
+  "code": "Gamma-0860",
+  "name": "Turquoise Ult Vy Dk (≈DMC-3808)",
+  "r": 54,
+  "g": 105,
+  "b": 112
+ },
+ {
+  "code": "Gamma-0857",
+  "name": "Turquoise Vy Dark (≈DMC-3809)",
+  "r": 63,
+  "g": 124,
+  "b": 133
+ },
+ {
+  "code": "Gamma-0856",
+  "name": "Turquoise Dark (≈DMC-3810)",
+  "r": 72,
+  "g": 142,
+  "b": 154
+ },
+ {
+  "code": "Gamma-3057",
+  "name": "Turquoise Dark (≈DMC-3810)",
+  "r": 72,
+  "g": 142,
+  "b": 154
+ },
+ {
+  "code": "Gamma-0853",
+  "name": "Turquoise Very Light (≈DMC-3811)",
+  "r": 188,
+  "g": 227,
+  "b": 230
+ },
+ {
+  "code": "Gamma-6035",
+  "name": "Turquoise Very Light (≈DMC-3811)",
+  "r": 188,
+  "g": 227,
+  "b": 230
+ },
+ {
+  "code": "Gamma-3133",
+  "name": "Sea Green Vy Dk (≈DMC-3812)",
+  "r": 47,
+  "g": 140,
+  "b": 132
+ },
+ {
+  "code": "Gamma-6075",
+  "name": "Sea Green Vy Dk (≈DMC-3812)",
+  "r": 47,
+  "g": 140,
+  "b": 132
+ },
+ {
+  "code": "Gamma-3144",
+  "name": "Blue Green Lt (≈DMC-3813)",
+  "r": 178,
+  "g": 212,
+  "b": 189
+ },
+ {
+  "code": "Gamma-3138",
+  "name": "Aquamarine (≈DMC-3814)",
+  "r": 80,
+  "g": 139,
+  "b": 125
+ },
+ {
+  "code": "Gamma-0411",
+  "name": "Celadon Green Dk (≈DMC-3815)",
+  "r": 71,
+  "g": 119,
+  "b": 89
+ },
+ {
+  "code": "Gamma-3143",
+  "name": "Celadon Green Dk (≈DMC-3815)",
+  "r": 71,
+  "g": 119,
+  "b": 89
+ },
+ {
+  "code": "Gamma-3062",
+  "name": "Celadon Green (≈DMC-3816)",
+  "r": 101,
+  "g": 165,
+  "b": 125
+ },
+ {
+  "code": "Gamma-3061",
+  "name": "Celadon Green Lt (≈DMC-3817)",
+  "r": 153,
+  "g": 195,
+  "b": 170
+ },
+ {
+  "code": "Gamma-3149",
+  "name": "Emerald Grn Ult V Dk (≈DMC-3818)",
+  "r": 17,
+  "g": 90,
+  "b": 59
+ },
+ {
+  "code": "Gamma-0414",
+  "name": "Emerald Grn Ult V Dk (≈DMC-3818)",
+  "r": 17,
+  "g": 90,
+  "b": 59
+ },
+ {
+  "code": "Gamma-0817",
+  "name": "Moss Green Lt (≈DMC-3819)",
+  "r": 224,
+  "g": 232,
+  "b": 104
+ },
+ {
+  "code": "Gamma-3020",
+  "name": "Straw Dark (≈DMC-3820)",
+  "r": 223,
+  "g": 182,
+  "b": 95
+ },
+ {
+  "code": "Gamma-3190",
+  "name": "Straw (≈DMC-3821)",
+  "r": 243,
+  "g": 206,
+  "b": 117
+ },
+ {
+  "code": "Gamma-0099",
+  "name": "Straw Light (≈DMC-3822)",
+  "r": 246,
+  "g": 220,
+  "b": 152
+ },
+ {
+  "code": "Gamma-0043",
+  "name": "Yellow Ultra Pale (≈DMC-3823)",
+  "r": 255,
+  "g": 253,
+  "b": 227
+ },
+ {
+  "code": "Gamma-0045",
+  "name": "Apricot Light (≈DMC-3824)",
+  "r": 254,
+  "g": 205,
+  "b": 194
+ },
+ {
+  "code": "Gamma-3203",
+  "name": "Pumpkin Pale (≈DMC-3825)",
+  "r": 253,
+  "g": 189,
+  "b": 150
+ },
+ {
+  "code": "Gamma-0926",
+  "name": "Golden Brown (≈DMC-3826)",
+  "r": 173,
+  "g": 114,
+  "b": 57
+ },
+ {
+  "code": "Gamma-0050",
+  "name": "Golden Brown Pale (≈DMC-3827)",
+  "r": 247,
+  "g": 187,
+  "b": 119
+ },
+ {
+  "code": "Gamma-3182",
+  "name": "Hazelnut Brown (≈DMC-3828)",
+  "r": 183,
+  "g": 139,
+  "b": 97
+ },
+ {
+  "code": "Gamma-3189",
+  "name": "Old Gold Vy Dark (≈DMC-3829)",
+  "r": 169,
+  "g": 130,
+  "b": 4
+ },
+ {
+  "code": "Gamma-3027",
+  "name": "Terra Cotta (≈DMC-3830)",
+  "r": 185,
+  "g": 85,
+  "b": 68
+ },
+ {
+  "code": "Gamma-3086",
+  "name": "Raspberry Dark (≈DMC-3831)",
+  "r": 179,
+  "g": 47,
+  "b": 72
+ },
+ {
+  "code": "Gamma-3085",
+  "name": "Raspberry Medium (≈DMC-3832)",
+  "r": 219,
+  "g": 85,
+  "b": 110
+ },
+ {
+  "code": "Gamma-3084",
+  "name": "Raspberry Light (≈DMC-3833)",
+  "r": 234,
+  "g": 134,
+  "b": 153
+ },
+ {
+  "code": "Gamma-3102",
+  "name": "Grape Dark (≈DMC-3834)",
+  "r": 114,
+  "g": 55,
+  "b": 93
+ },
+ {
+  "code": "Gamma-0730",
+  "name": "Grape Medium (≈DMC-3835)",
+  "r": 148,
+  "g": 96,
+  "b": 131
+ },
+ {
+  "code": "Gamma-0068",
+  "name": "Grape Light (≈DMC-3836)",
+  "r": 186,
+  "g": 145,
+  "b": 170
+ },
+ {
+  "code": "Gamma-0112",
+  "name": "Lavender Ultra Dark (≈DMC-3837)",
+  "r": 108,
+  "g": 58,
+  "b": 110
+ },
+ {
+  "code": "Gamma-3112",
+  "name": "Lavender Blue Dark (≈DMC-3838)",
+  "r": 92,
+  "g": 114,
+  "b": 148
+ },
+ {
+  "code": "Gamma-0081",
+  "name": "Lavender Blue Med (≈DMC-3839)",
+  "r": 123,
+  "g": 142,
+  "b": 171
+ },
+ {
+  "code": "Gamma-0302",
+  "name": "Lavender Blue Light (≈DMC-3840)",
+  "r": 176,
+  "g": 192,
+  "b": 218
+ },
+ {
+  "code": "Gamma-0301",
+  "name": "Baby Blue Pale (≈DMC-3841)",
+  "r": 205,
+  "g": 223,
+  "b": 237
+ },
+ {
+  "code": "Gamma-3126",
+  "name": "Wedgewood Vry Dk (≈DMC-3842)",
+  "r": 50,
+  "g": 102,
+  "b": 124
+ },
+ {
+  "code": "Gamma-3122",
+  "name": "Electric Blue (≈DMC-3843)",
+  "r": 20,
+  "g": 170,
+  "b": 208
+ },
+ {
+  "code": "Gamma-0085",
+  "name": "Turquoise Bright Dark (≈DMC-3844)",
+  "r": 18,
+  "g": 174,
+  "b": 186
+ },
+ {
+  "code": "Gamma-0087",
+  "name": "Turquoise Bright Med (≈DMC-3845)",
+  "r": 4,
+  "g": 196,
+  "b": 202
+ },
+ {
+  "code": "Gamma-3123",
+  "name": "Turquoise Bright Light (≈DMC-3846)",
+  "r": 6,
+  "g": 227,
+  "b": 230
+ },
+ {
+  "code": "Gamma-3131",
+  "name": "Teal Green Dark (≈DMC-3847)",
+  "r": 52,
+  "g": 125,
+  "b": 117
+ },
+ {
+  "code": "Gamma-3059",
+  "name": "Teal Green Med (≈DMC-3848)",
+  "r": 85,
+  "g": 147,
+  "b": 146
+ },
+ {
+  "code": "Gamma-3058",
+  "name": "Teal Green Light (≈DMC-3849)",
+  "r": 82,
+  "g": 179,
+  "b": 164
+ },
+ {
+  "code": "Gamma-3136",
+  "name": "Green Bright Dk (≈DMC-3850)",
+  "r": 55,
+  "g": 132,
+  "b": 119
+ },
+ {
+  "code": "Gamma-3134",
+  "name": "Green Bright Lt (≈DMC-3851)",
+  "r": 73,
+  "g": 179,
+  "b": 161
+ },
+ {
+  "code": "Gamma-3191",
+  "name": "Straw Very Dark (≈DMC-3852)",
+  "r": 205,
+  "g": 157,
+  "b": 55
+ },
+ {
+  "code": "Gamma-0107",
+  "name": "Autumn Gold Dk (≈DMC-3853)",
+  "r": 242,
+  "g": 151,
+  "b": 70
+ },
+ {
+  "code": "Gamma-3209",
+  "name": "Autumn Gold Med (≈DMC-3854)",
+  "r": 242,
+  "g": 175,
+  "b": 104
+ },
+ {
+  "code": "Gamma-3208",
+  "name": "Autumn Gold Lt (≈DMC-3855)",
+  "r": 250,
+  "g": 211,
+  "b": 150
+ },
+ {
+  "code": "Gamma-0047",
+  "name": "Mahogany Ult Vy Lt (≈DMC-3856)",
+  "r": 255,
+  "g": 211,
+  "b": 181
+ },
+ {
+  "code": "Gamma-0772",
+  "name": "Rosewood Dark (≈DMC-3857)",
+  "r": 104,
+  "g": 37,
+  "b": 26
+ },
+ {
+  "code": "Gamma-3029",
+  "name": "Rosewood Med (≈DMC-3858)",
+  "r": 150,
+  "g": 74,
+  "b": 63
+ },
+ {
+  "code": "Gamma-3028",
+  "name": "Rosewood Light (≈DMC-3859)",
+  "r": 186,
+  "g": 139,
+  "b": 124
+ },
+ {
+  "code": "Gamma-3032",
+  "name": "Cocoa (≈DMC-3860)",
+  "r": 125,
+  "g": 93,
+  "b": 87
+ },
+ {
+  "code": "Gamma-3217",
+  "name": "Cocoa Light (≈DMC-3861)",
+  "r": 166,
+  "g": 136,
+  "b": 129
+ },
+ {
+  "code": "Gamma-0808",
+  "name": "Mocha Beige Dark (≈DMC-3862)",
+  "r": 138,
+  "g": 110,
+  "b": 78
+ },
+ {
+  "code": "Gamma-3035",
+  "name": "Mocha Beige Med (≈DMC-3863)",
+  "r": 164,
+  "g": 131,
+  "b": 92
+ },
+ {
+  "code": "Gamma-3034",
+  "name": "Mocha Beige Light (≈DMC-3864)",
+  "r": 203,
+  "g": 182,
+  "b": 156
+ },
+ {
+  "code": "Gamma-0056",
+  "name": "Mocha Beige Light (≈DMC-3864)",
+  "r": 203,
+  "g": 182,
+  "b": 156
+ },
+ {
+  "code": "Gamma-3250",
+  "name": "Winter White (≈DMC-3865)",
+  "r": 249,
+  "g": 247,
+  "b": 241
+ },
+ {
+  "code": "Gamma-0034",
+  "name": "Mocha Brn Ult Vy Lt (≈DMC-3866)",
+  "r": 250,
+  "g": 246,
+  "b": 240
+ },
+ {
+  "code": "Gamma-3042",
+  "name": "Mocha Brn Ult Vy Lt (≈DMC-3866)",
+  "r": 250,
+  "g": 246,
+  "b": 240
+ },
+ {
+  "code": "Gamma-0213",
+  "name": "Grass Green Very Dark (≈Anchor 246)",
+  "r": 58,
+  "g": 82,
+  "b": 65
+ },
+ {
+  "code": "Gamma-0316",
+  "name": "Grass Green (≈Anchor 241)",
+  "r": 161,
+  "g": 196,
+  "b": 125
+ },
+ {
+  "code": "Gamma-0419",
+  "name": "Amethyst Medium (≈Anchor 872)",
+  "r": 156,
+  "g": 125,
+  "b": 133
+ },
+ {
+  "code": "Gamma-0611",
+  "name": "Antique Rose Dark (≈Anchor 78)",
+  "r": 171,
+  "g": 22,
+  "b": 95
+ },
+ {
+  "code": "Gamma-0613",
+  "name": "Avocado Light (≈Anchor 265)",
+  "r": 225,
+  "g": 249,
+  "b": 190
+ },
+ {
+  "code": "Gamma-0616",
+  "name": "Grass Green Ultra Dark (≈Anchor 1044)",
+  "r": 89,
+  "g": 92,
+  "b": 78
+ },
+ {
+  "code": "Gamma-0644",
+  "name": "Linen Medium (≈Anchor 392)",
+  "r": 231,
+  "g": 207,
+  "b": 178
+ },
+ {
+  "code": "Gamma-0652",
+  "name": "Olive Green Light (≈Anchor 278)",
+  "r": 206,
+  "g": 244,
+  "b": 7
+ },
+ {
+  "code": "Gamma-0673",
+  "name": "Rose Grey Medium (≈Anchor 232)",
+  "r": 210,
+  "g": 185,
+  "b": 175
+ },
+ {
+  "code": "Gamma-0676",
+  "name": "Stone Grey Dark (≈Anchor 273)",
+  "r": 113,
+  "g": 113,
+  "b": 113
+ },
+ {
+  "code": "Gamma-0758",
+  "name": "Antique Bleu Dark (≈Anchor 1035)",
+  "r": 102,
+  "g": 122,
+  "b": 140
+ },
+ {
+  "code": "Gamma-0804",
+  "name": "Dessert Medium (≈Anchor 373)",
+  "r": 191,
+  "g": 157,
+  "b": 105
+ },
+ {
+  "code": "Gamma-0805",
+  "name": "Dessert Medium Dark (≈Anchor 374)",
+  "r": 140,
+  "g": 91,
+  "b": 43
+ },
+ {
+  "code": "Gamma-0806",
+  "name": "Dessert Medium Dark (≈Anchor 374)",
+  "r": 140,
+  "g": 91,
+  "b": 43
+ },
+ {
+  "code": "Gamma-0807",
+  "name": "Dessert Dark (≈Anchor 375)",
+  "r": 153,
+  "g": 92,
+  "b": 48
+ },
+ {
+  "code": "Gamma-0871",
+  "name": "Raspberry Very Dark (≈Anchor 72)",
+  "r": 230,
+  "g": 0,
+  "b": 102
+ },
+ {
+  "code": "Gamma-0877",
+  "name": "Antique Mauve Medium (≈Anchor 1017)",
+  "r": 220,
+  "g": 141,
+  "b": 141
+ },
+ {
+  "code": "Gamma-0927",
+  "name": "Mocha Medium (≈Anchor 355)",
+  "r": 158,
+  "g": 67,
+  "b": 18
+ },
+ {
+  "code": "Gamma-0969",
+  "name": "Charcoal Grey Medium (≈Anchor 235)",
+  "r": 167,
+  "g": 139,
+  "b": 136
+ },
+ {
+  "code": "Gamma-2130",
+  "name": "Nutmeg Medium Light (≈Anchor 362)",
+  "r": 238,
+  "g": 171,
+  "b": 121
+ },
+ {
+  "code": "Gamma-4195",
+  "name": "Amethyst Dark (≈Anchor 873)",
+  "r": 156,
+  "g": 125,
+  "b": 133
+ },
+ {
+  "code": "Gamma-5130",
+  "name": "Jonquil Very Light (≈Anchor 292)",
+  "r": 255,
+  "g": 255,
+  "b": 220
+ }
+]
